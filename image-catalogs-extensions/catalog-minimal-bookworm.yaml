@@ -387,7 +387,7 @@ spec:
             - system
         - name: hypopg
           image:
-            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611241557-19-bookworm@sha256:5a3fb1e0ed4d8135113b6783d29501b324ad5833670742ec895a97802d44fffa
+            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-19-bookworm@sha256:d76db2046f85dcf5a0e629b9ce0dfbdabc21e72959dfeaba67751d712d2ddeb8
         - name: icu-ext
           image:
             reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-19-bookworm@sha256:4111e851c9ce826a6ab08c4a0ea3e92916308bebc45937a268f6faaf01e3f0da

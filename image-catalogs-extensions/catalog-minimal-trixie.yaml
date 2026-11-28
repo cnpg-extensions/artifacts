@@ -402,7 +402,7 @@ spec:
             - system
         - name: hypopg
           image:
-            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611241557-19-trixie@sha256:3092ca1ee94f2f6cf38ab39820f27c8614bc2a100287c3ac9fa7b11e3e34c983
+            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-19-trixie@sha256:3f0517172c6c51ef341f0c022c0d4ebe834ca23892ccd80f2e9c928a16835f0f
         - name: icu-ext
           image:
             reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-19-trixie@sha256:a3ba56c43ef8c6bc3d51364191125bd507192040352b35d62339e9894d73686a
