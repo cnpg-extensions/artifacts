@@ -60,12 +60,12 @@ spec:
             reference: ghcr.io/cnpg-extensions/hll:2.21-202611280842-18-trixie@sha256:a4cb4079d9e09399d990d6e19ea50afbb028dac4b4597c1f796c20094441c7d3
         - name: http
           image:
-            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611241602-18-trixie@sha256:4f4903abb7502574112736d281563fbe9f3115297c9667605a70dabaa8e4088a
+            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611281408-18-trixie@sha256:8a09d38726f9ce5c071ce9c349fdfee03cedf8874003aa2ff02f14326f8cce54
           ld_library_path:
             - system
         - name: hypopg
           image:
-            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611241557-18-trixie@sha256:15591a2a36306436b2b28958ef01d89ee3a88fe3917f54ddecd8eae0a9e759f2
+            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-18-trixie@sha256:86477597a8deb397c0e9f013c6eb18ed5d68c3a606aac800ae2f1650616dd104
         - name: icu-ext
           image:
             reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-18-trixie@sha256:2077bada97e2e138aef3152d0e2fc1fd54d24989ff902604b3ad368c554c50b2
@@ -397,7 +397,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/hll:2.21-202611280842-19-trixie@sha256:e68093989a64a18be740907bac89f8c43497a3ed7c68cb9e4b44b3beaa28d324
         - name: http
           image:
-            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611241602-19-trixie@sha256:0a31c005cad71ebf6f432283b57f2ee9564047f84dc8110274ab6728ec568480
+            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611281408-19-trixie@sha256:34cdb2037db83e8738d06cb422944c20b1ac85ace625a55197e07cc73b847dd9
           ld_library_path:
             - system
         - name: hypopg

@@ -55,12 +55,12 @@ spec:
             reference: ghcr.io/cnpg-extensions/hll:2.21-202611280842-18-bookworm@sha256:dfff6d8f72c54caa60565fd17195cf7f79fed92c61bf4b04d2be4b0f7435c60e
         - name: http
           image:
-            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611241602-18-bookworm@sha256:adf7198c01cdf2be0d6bae68f38d53d1d63d8f1c02173f6d7609c236fa098681
+            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611281408-18-bookworm@sha256:3a0167539d105ec43caa03b8f64cde7bb0f20457f9cff371143e238a1df110d9
           ld_library_path:
             - system
         - name: hypopg
           image:
-            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611241557-18-bookworm@sha256:41db7787c872ec7c17dae9e6b6e1014fa88fab46393ac66e6e8995f7b23d511b
+            reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-18-bookworm@sha256:b528003d6e2b04d51261922c9c7c6c93605361bf5c0b1d7bfca9a1167c1c17fd
         - name: icu-ext
           image:
             reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-18-bookworm@sha256:dbe2e970ffd38e20187e0a5625ca33290f006a875a36e8f7181c71fe08f9300d
@@ -382,7 +382,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/hll:2.21-202611280842-19-bookworm@sha256:6f808e25f26ea6bb836bc8398ac8b9700488e748c36e1aef170c59b4c1e30455
         - name: http
           image:
-            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611241602-19-bookworm@sha256:05cf3dc5571a59265a5d1e3ce2af626c1f891595d252cdf44e09a07805ff0daf
+            reference: ghcr.io/cnpg-extensions/http:1.7.2-202611281408-19-bookworm@sha256:24696defa3e9ff62b19b103a13b5896e3353e4fc1d20ce129a42a7664354caf2
           ld_library_path:
             - system
         - name: hypopg
