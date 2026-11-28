@@ -63,10 +63,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-18-bookworm@sha256:b528003d6e2b04d51261922c9c7c6c93605361bf5c0b1d7bfca9a1167c1c17fd
         - name: icu-ext
           image:
-            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-18-bookworm@sha256:dbe2e970ffd38e20187e0a5625ca33290f006a875a36e8f7181c71fe08f9300d
+            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611281741-18-bookworm@sha256:1a2b043acf0b34506f93461387f5ccc99d7ac8779830e6f7729974341a7dcbb4
         - name: ip4r
           image:
-            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611241619-18-bookworm@sha256:5a3958086c16c7a1c69caf87ed3bf1f32b520db9ca57568c5d4be477641dc282
+            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611281742-18-bookworm@sha256:f8de29d9f979344bfdfacc3750b46a5e4853104fcfeee82a67ec027a954e3478
         - name: jsquery
           image:
             reference: ghcr.io/cnpg-extensions/jsquery:1.2-202611131653-18-bookworm@sha256:3e3a693963cb3069b9b816eaa3f7d481913906958ea6d2b92933818e737b90e5
@@ -390,10 +390,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-19-bookworm@sha256:d76db2046f85dcf5a0e629b9ce0dfbdabc21e72959dfeaba67751d712d2ddeb8
         - name: icu-ext
           image:
-            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-19-bookworm@sha256:4111e851c9ce826a6ab08c4a0ea3e92916308bebc45937a268f6faaf01e3f0da
+            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611281741-19-bookworm@sha256:d9bcf253079aae2774a3b663a48359eafa856c7bd3f9fc007d9a410d0b6c1126
         - name: ip4r
           image:
-            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611241619-19-bookworm@sha256:bc8036867819532d1577669a7147729ee04053ae9d760be9221dcbc999c0bb76
+            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611281742-19-bookworm@sha256:086d46a924e97e99f957cade3d3fec5273a101f6f14fb82be489e9b91f3aa6a2
         - name: mimeo
           image:
             reference: ghcr.io/cnpg-extensions/mimeo:1.5.1-202611241604-19-bookworm@sha256:6c481f11b695148ed080ab86bdf2dee970f0aa7af70ccf768822f3ba7214c54d

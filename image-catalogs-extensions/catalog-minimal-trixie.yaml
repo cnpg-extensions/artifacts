@@ -68,10 +68,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-18-trixie@sha256:86477597a8deb397c0e9f013c6eb18ed5d68c3a606aac800ae2f1650616dd104
         - name: icu-ext
           image:
-            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-18-trixie@sha256:2077bada97e2e138aef3152d0e2fc1fd54d24989ff902604b3ad368c554c50b2
+            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611281741-18-trixie@sha256:8b3424f0c738f8101fc58ab281a4a48af390974c2c46c13ebd26b3765cb3c4b1
         - name: ip4r
           image:
-            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611241619-18-trixie@sha256:cba3e8909bb7f907f074ea4661c57314a0542b3f851d8d6a6e0c77ddb81a1aa5
+            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611281742-18-trixie@sha256:cfba8481091b2a664e10a12f0536e79937da2196dcc0f5c7b99cbb7c799a5f51
         - name: jsquery
           image:
             reference: ghcr.io/cnpg-extensions/jsquery:1.2-202611131653-18-trixie@sha256:4abc73c8ad509b77a05cd1f7f7853f7f3ac121408bbdc8d5d0473177e2f48c03
@@ -405,10 +405,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/hypopg:1.4.5-202611281411-19-trixie@sha256:3f0517172c6c51ef341f0c022c0d4ebe834ca23892ccd80f2e9c928a16835f0f
         - name: icu-ext
           image:
-            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611241609-19-trixie@sha256:a3ba56c43ef8c6bc3d51364191125bd507192040352b35d62339e9894d73686a
+            reference: ghcr.io/cnpg-extensions/icu-ext:1.11.0-202611281741-19-trixie@sha256:f791933f8748e2658f496251ff1967354edf750dcd4fc4a5613432604d356e87
         - name: ip4r
           image:
-            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611241619-19-trixie@sha256:d17d448f1d35ba4d9d5b3b8ca9b6e3dddf3a5b06aff46ed7ebd371be4fedfc54
+            reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611281742-19-trixie@sha256:eaeb820fc2e2dba0b2d70a50cab8f7aa888c5aa74c367dd9bf3342c5b0fb830e
         - name: mimeo
           image:
             reference: ghcr.io/cnpg-extensions/mimeo:1.5.1-202611241604-19-trixie@sha256:dc0563436cbdb08ba1c99aaf12214cc6fcefcbcff33827a41eaa3d40df4ec280
