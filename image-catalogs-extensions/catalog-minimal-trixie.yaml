@@ -185,10 +185,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-18-trixie@sha256:e0c9864041ab7b4155806a2c55625bd169bbc4a75e07c25353b1214a3d41e684
         - name: pg-stat-plans
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611241625-18-trixie@sha256:51b1f8db6bfabe776ad8907fb67c2741183b64fab21a0ee63d75c6bb9375b316
+            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611292048-18-trixie@sha256:c86d1c5f6b652e76c24e4d013c4c00ba9d118139f305dc71c7daad1857aec2bd
         - name: pg-stat-tcpinfo
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611241603-18-trixie@sha256:639aa2cfdffaaee8a8dfbfb553dc4397ce26b38f65f60a528baf672b269c7381
+            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611292050-18-trixie@sha256:55b75be8a581cd655eebac8be5378f9fb652e21ea72f275f374b895e47982aa0
         - name: pg-statviz
           image:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-18-trixie@sha256:db7640b44b68dc6f0952b035594e89d885fa0d7e59ac9b6f08a767067c268a9e
@@ -491,10 +491,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-19-trixie@sha256:175992485d46bafa57ad7a30d2ada6323cf950a9af3ace77cb2a4522ae4444dc
         - name: pg-stat-plans
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611241625-19-trixie@sha256:c87e4b53391c4ae33d6145e93c583a73c366e9fc4c77d8a24e8fefffaa2ecba2
+            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611292048-19-trixie@sha256:06c9da7ae989157f660cc51f6ffab62a438177949c434ce61945d383702058f0
         - name: pg-stat-tcpinfo
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611241603-19-trixie@sha256:67c08ae3ca9594614c818ea7b15b7c7b9ab76b46a0134d1627b0e3681483be83
+            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611292050-19-trixie@sha256:42d045d00f18b1372014f956bf0094cabe799c54713161040d62e96eff33425b
         - name: pg-statviz
           image:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-19-trixie@sha256:1d9a012f052a32e7f8e29118ab2d8237f57facd8b08f04ed7c84796d5e1a4372

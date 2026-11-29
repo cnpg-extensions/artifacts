@@ -175,10 +175,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-18-bookworm@sha256:d636ae03bdac68264d76ac5766affddbc88037cf6d4c1e30980bc994e251c2fd
         - name: pg-stat-plans
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611241625-18-bookworm@sha256:2aaead4a39048ec3140313f8fa71f10f27321f4ced48baf88cd29fe007d6138b
+            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611292048-18-bookworm@sha256:44350384d4f8915071d0d071ad4b8ef20e492be05f72345441d0201736fd896d
         - name: pg-stat-tcpinfo
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611241603-18-bookworm@sha256:fe11e30524fd0c4625054fc4231132af50d07c1658eebcd59f56b18e7978b302
+            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611292050-18-bookworm@sha256:b2e738bee3256e72a88901321a9d1dea8b03e8cfa8ae6add4398c21085a7bb81
         - name: pg-statviz
           image:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-18-bookworm@sha256:8e2acf0ffef56fb0452d7df852e832254f4a65b1e51832669b2155a7fb6dbc44
@@ -471,10 +471,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-19-bookworm@sha256:fa572cddabf20c27a80ca261c962b86154cfc29e2e96315e1cb5bf199da598b2
         - name: pg-stat-plans
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611241625-19-bookworm@sha256:a8d61005c2494165a1b70854a2a28b64ae96aefd024f5ffb5eed48e61230fdfa
+            reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611292048-19-bookworm@sha256:5cb776e6474eb3b78d51092009503d540f7b9d2b24eb7da9580c5f935dc71531
         - name: pg-stat-tcpinfo
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611241603-19-bookworm@sha256:cbca9f8a96a3e2ee6730c1df2803900a45c2d08d7a27187e75ebd3e24b1a6460
+            reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202611292050-19-bookworm@sha256:6e4a4c0cde6d2238a4dca3bf81e4db70ef4316429e4acd4590ed6befeb75a57a
         - name: pg-statviz
           image:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-19-bookworm@sha256:9d927df70d5a9f31cfd4c3a1108526986642802fa7e8373f3de29c359ad5101e
