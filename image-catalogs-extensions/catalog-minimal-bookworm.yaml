@@ -89,7 +89,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/periods:1.2.3-202611100018-18-bookworm@sha256:61c0041fccabb094a5120d91255e60c8ea3a1e012bbd4992c8fedf7b1ab31c2c
         - name: pg-background
           image:
-            reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611241621-18-bookworm@sha256:cfc948419e8c3a36a8620cd2cea2b3be0f44536122161a2e4b21b015867044c9
+            reference: ghcr.io/cnpg-extensions/pg-background:2.0.5-202611290445-18-bookworm@sha256:72d21d30b822b6f9611061ae968c0b11b329eaf6c49fce9d388919c4e03721ed
         - name: pg-crash
           image:
             reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202611271443-18-bookworm@sha256:1d8b16cd876110f6f9918f709f146858cc7412edda23bd7131d546acf5dcf749
@@ -405,7 +405,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/orafce:4.17.2-202611250255-19-bookworm@sha256:48137c3f6fc31c4fd5e8910eccf326811d1507d02ae47f36b242524ea2af14ca
         - name: pg-background
           image:
-            reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611241621-19-bookworm@sha256:e5cdf57523f198309b412bf10f69042f7d811e6b1810f2647b8f07e04416d2c7
+            reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611290445-19-bookworm@sha256:9a3cba16daf574d874e7337bb36f697ac321c4aa0f355c6a78bedbe8c6261b03
         - name: pg-crash
           image:
             reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202611271443-19-bookworm@sha256:e0346be9adb8e69e984be308c87c6cd5e988b34b889473a7e4f5ebd24de8c355

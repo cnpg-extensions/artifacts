@@ -94,7 +94,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/periods:1.2.3-202611100018-18-trixie@sha256:a03ffda4dc65d99564fdb663899adb92be1bfe3a2b74073f40b50e831060e976
         - name: pg-background
           image:
-            reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611241621-18-trixie@sha256:a123a2d195f4d49e66472f722e1befca011bfa8459dcddb92a891b8b854c47c2
+            reference: ghcr.io/cnpg-extensions/pg-background:2.0.5-202611290445-18-trixie@sha256:0370a8fc674e2ae41e391cf342227348f31a95d6b77168278fabf9e825d30321
         - name: pg-crash
           image:
             reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202611271443-18-trixie@sha256:26c9d6151c2fdecf5ee777c93c831a1d792f3335e94c155412c9e1154c936360
@@ -420,7 +420,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/orafce:4.17.2-202611250255-19-trixie@sha256:15e247947d5d05e7e4509348b4098a584f17779662d72ef031c414e68052172c
         - name: pg-background
           image:
-            reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611241621-19-trixie@sha256:88064c2041bdfdd911829a91a8110533f15f7efef5d59409b36d101340b64b9a
+            reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611290445-19-trixie@sha256:d55416414d8b161f2a23184dec14e02dd0194e583fb89a916f3fe6de44cb4bda
         - name: pg-crash
           image:
             reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202611271443-19-trixie@sha256:47883fadc6f101afd2758a70f33e85ce53209114d81340691846fe3f3241f1be
