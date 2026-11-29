@@ -133,12 +133,12 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-permissions:1.6-202611251234-18-bookworm@sha256:4b17a32f198b83087c54792764742465c9c3ca4133318fbf146187978aa7fc63
         - name: pg-pwhash
           image:
-            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611241824-18-bookworm@sha256:354f6820c2732f0bdce72cf8a7b46a37a9c1ad382234538a4c5cf784c9c00c6f
+            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611291454-18-bookworm@sha256:f2bcc4632782f676e2af3a28c535200a880faa49c4c0f9516f8ad83d23ce2d1b
           ld_library_path:
             - system
         - name: pg-qualstats
           image:
-            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611241824-18-bookworm@sha256:f61b33a4f4b33c2db685922dc532d0f1d366acc59fe7ef4656f7c743538221df
+            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611291452-18-bookworm@sha256:db48741c2949d14ee47546834ccba89fc42c89c778f10545379496cbbba3a6b0
         - name: pg-rage-terminator
           image:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-18-bookworm@sha256:1b002906d6e697fc892a71171b160f4fb5d165dcf53dd8476fc952ecdb9dd148
@@ -440,12 +440,12 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-permissions:1.6-202611251234-19-bookworm@sha256:c0b49e5edd0ef8406bee5542f0b91dc6e5c9eb27d825cd9358aff3033bf125bd
         - name: pg-pwhash
           image:
-            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611241824-19-bookworm@sha256:8fc104735bf309e79fb186ec3381bbe66207096f705358d346d7ab8fce2a7322
+            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611291454-19-bookworm@sha256:812f3f3bd6d48888302672bca6f731d3948dd39806492544bff1e1eca0e3e7d1
           ld_library_path:
             - system
         - name: pg-qualstats
           image:
-            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611241824-19-bookworm@sha256:c7cdc1fb454429bef97df76f6eb0b677f93f39687fe0126776f9dc70a06d1b5e
+            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611291452-19-bookworm@sha256:337666703f2e7b2ab0e36336d3b7aced5809d05847785200ba3a402ff5caea7b
         - name: pg-rage-terminator
           image:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-19-bookworm@sha256:2a5a3d95f85e031575b8d91d396b70afd493aa68a92bbeb50b00cc45e48bbbc2

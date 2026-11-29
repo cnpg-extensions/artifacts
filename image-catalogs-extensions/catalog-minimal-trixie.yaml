@@ -143,12 +143,12 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-permissions:1.6-202611251234-18-trixie@sha256:4ba8f31784bfc4e702cf3a64056c7c4a0f47ad6fe43da8fa506069d12f08c8fb
         - name: pg-pwhash
           image:
-            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611241824-18-trixie@sha256:f21edfd4e9f60e189e9abc546395ffc1210ed17832294bf3a09e90c1173ab9d7
+            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611291454-18-trixie@sha256:e571333152eab2481c069957da1aae04918fdc691030dcbf98f909542289550f
           ld_library_path:
             - system
         - name: pg-qualstats
           image:
-            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611241824-18-trixie@sha256:e690ebe0baa20199efe10bac779a29d3e89804313a6f45eb69c8a20f9ed8a546
+            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611291452-18-trixie@sha256:534ea7943bb43a83083e4a13e4b6b424ecd4683124d83a0ce548d75a840558a3
         - name: pg-rage-terminator
           image:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-18-trixie@sha256:75aadff524d8c971fa8517955ab4346751d3928c3b0f06dc576fd7896bbaa40c
@@ -460,12 +460,12 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-permissions:1.6-202611251234-19-trixie@sha256:70a88a4bb97d23b189e1eacb4c3b19bee4f83424bd1c4d99a5f4be014a47451b
         - name: pg-pwhash
           image:
-            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611241824-19-trixie@sha256:a20b18825c6643931b843d19de6baf7f6608f7aee0f0ced0358f1ce39e800084
+            reference: ghcr.io/cnpg-extensions/pg-pwhash:1.0-202611291454-19-trixie@sha256:dc1c2347757abf14d069ea07eb8bd62c0a38851e3833b61bb8ce9964f0d4dc85
           ld_library_path:
             - system
         - name: pg-qualstats
           image:
-            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611241824-19-trixie@sha256:b6de5b7d231e3892e4f972eeb0d2447d9bebc03631c623b693c1dc049e27c02c
+            reference: ghcr.io/cnpg-extensions/pg-qualstats:2.1.4-202611291452-19-trixie@sha256:b6b32930051325d8b9bb56850ad0ac0dc7f267acff6879c7e158f20cf5c0b0a0
         - name: pg-rage-terminator
           image:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-19-trixie@sha256:5ed239c3bfa61b1ec23b421e42da10e6866c128f028b4cac6a11966043a30e83
