@@ -157,7 +157,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202611241623-18-trixie@sha256:616074f270707888f9d1619c6ca8bfc81402e2c272804921794f6bd2ef71fda4
         - name: pg-rewrite
           image:
-            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611241557-18-trixie@sha256:8e8e1314d28113ab568116afed05ee61626107a3b9a7df1585283f9528387751
+            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611291645-18-trixie@sha256:d805588b20d62d5d6305f1ce8e7e7b89c57baed5f6ca0bdfc4303d910aa1980f
         - name: pg-rrule
           image:
             reference: ghcr.io/cnpg-extensions/pg-rrule:0.3.0-202611241630-18-trixie@sha256:302cb3eef6477454368dedcbaf75218d4fb892a36cf42165ed34a7f46309e8a3
@@ -179,7 +179,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-18-trixie@sha256:fe5df1b6b2f7197506ae230a6632432511fe95f475b65cde27aa52ac28e5e900
         - name: pg-stat-kcache
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611241626-18-trixie@sha256:2ff484ce57a1efa71caf947b92d925d1f18bfed27355d877a4ad1027daa5ae7a
+            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611291645-18-trixie@sha256:eb1a38f1c18cb57dfafc0747636e50241d33bc93eefd2ef5d5c1f8cbd0f6686d
         - name: pg-stat-log
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-18-trixie@sha256:e0c9864041ab7b4155806a2c55625bd169bbc4a75e07c25353b1214a3d41e684
@@ -474,7 +474,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202611241623-19-trixie@sha256:c937f4a28c301e44b1d3e1cb989199e4faf582a464a5d80d5e96010d4f22715b
         - name: pg-rewrite
           image:
-            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611241557-19-trixie@sha256:a9d42e804f026d279a5f4a6abb1a208d71b61e9f0390a7c9df57798af399f097
+            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611291645-19-trixie@sha256:0058a8db720123534b73138ad140e31ecb56392bcfc6104495192c9f9dac36ae
         - name: pg-rrule
           image:
             reference: ghcr.io/cnpg-extensions/pg-rrule:0.3.0-202611241630-19-trixie@sha256:4a7e4e857908fd3bb4d42f182c3f4dc723561ebe419efaada37d4ba473957ce1
@@ -485,7 +485,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-19-trixie@sha256:4f9b0a180f08739b1d85a759d42cb8b1e886434f8537b660922997d042757af1
         - name: pg-stat-kcache
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611241626-19-trixie@sha256:9b7496635ba6fc1885752eec5ed62f1db5174405771f41e05c7199c76e8a1be6
+            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611291645-19-trixie@sha256:e3c1bdfeff1a23f2dc959e52ff87c209b6daf90363f16473740603bebf4a59d6
         - name: pg-stat-log
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-19-trixie@sha256:175992485d46bafa57ad7a30d2ada6323cf950a9af3ace77cb2a4522ae4444dc

@@ -147,7 +147,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202611241623-18-bookworm@sha256:ee889c6efaa3119f679f5f1aa66850f2f129aee1a166140846dbe556a1e91de3
         - name: pg-rewrite
           image:
-            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611241557-18-bookworm@sha256:0657970c6dd06f1e75525ce4abe27f0a4508d9f10f9dd99e69f40422e29faac0
+            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611291645-18-bookworm@sha256:ec5041988f12eb4b1b108963cde1276c05631ea82640f5cedcd0447b80b2487b
         - name: pg-rrule
           image:
             reference: ghcr.io/cnpg-extensions/pg-rrule:0.3.0-202611241630-18-bookworm@sha256:77c80c5667f99f468338b9d474f8a251244bbd8c31b560c344eb3b8832805484
@@ -169,7 +169,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-18-bookworm@sha256:dbc825b20da842aaecc567ff43692334c463dc04e9213dd48ba98ed3bd8f4582
         - name: pg-stat-kcache
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611241626-18-bookworm@sha256:d49605ef19a41d0a1d97ebe95c644c5090f904ea20c3e0c57060596ec0a4db8f
+            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611291645-18-bookworm@sha256:5c3b6604d8594b384a810fd75d2112b3e7ec9df26da7800ae2f3e970a13e130a
         - name: pg-stat-log
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-18-bookworm@sha256:d636ae03bdac68264d76ac5766affddbc88037cf6d4c1e30980bc994e251c2fd
@@ -454,7 +454,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202611241623-19-bookworm@sha256:0c65f557b5c3d384f7f8cc95b761b2ccafce6d0195ab7c6c918da1b103db2095
         - name: pg-rewrite
           image:
-            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611241557-19-bookworm@sha256:4d8518349d907eddbf5650cbe273803d1e72ea1b3ad49152f599ae6cb9171564
+            reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202611291645-19-bookworm@sha256:d6fdfcabf5b8d3caeb35d67d74c5e4268f8b855df35ff4dd09e7554a23c7fb8d
         - name: pg-rrule
           image:
             reference: ghcr.io/cnpg-extensions/pg-rrule:0.3.0-202611241630-19-bookworm@sha256:e52555271b49140e2bf4ea99e7ea18f0c717e04384cea713dfe58d677a975803
@@ -465,7 +465,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-19-bookworm@sha256:fb7c7c5a3c56478ea25f9ea4f36e56f305dc80f7ef757637491ed483e1c59d0d
         - name: pg-stat-kcache
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611241626-19-bookworm@sha256:2ab8c9aa2ef85abc6a2872ca5345757a6dfdf777778af2007d562fdef8a4585e
+            reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611291645-19-bookworm@sha256:5dc95205dc681420ab43cc6978a4fcfca8f0c8e019f2d921f13dc2a97911fa3c
         - name: pg-stat-log
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-19-bookworm@sha256:fa572cddabf20c27a80ca261c962b86154cfc29e2e96315e1cb5bf199da598b2
