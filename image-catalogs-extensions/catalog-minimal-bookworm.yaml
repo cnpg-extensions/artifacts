@@ -225,7 +225,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgnodemx:2.0.1-202611220730-18-bookworm@sha256:35df479263f18871af1c97cfdd5c7f1552a76a6ab35e10499eabb0a225a512d4
         - name: pgpcre
           image:
-            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611241627-18-bookworm@sha256:d6737d744c95da1d58158e15e923d2ecdee01127b5fb31f2a8492f0809284a9e
+            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611301530-18-bookworm@sha256:cb5c1d1ffd3a7b1d8b2189af59fc3754689bec30451982cac1bfa32398ce10c8
         - name: pgq
           image:
             reference: ghcr.io/cnpg-extensions/pgq:3.5.2-202611301503-18-bookworm@sha256:8b15a640e96c37f67d7a19ae3198ed8c9562adcb315b2425756a907f26917902
@@ -515,7 +515,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-19-bookworm@sha256:a47086b66354c997568d3ef9f57ef6f3cd278160ec848a8f21beca1731d2c4ee
         - name: pgpcre
           image:
-            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611241627-19-bookworm@sha256:bc5c99742f1c41cd74c179148739615af143dd51d1d1a76362608711763c9bd1
+            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611301530-19-bookworm@sha256:f99e0a8bc21cd97962e24b7b40ae01a5cc17897c1c2721f71eb5b07a212742a0
         - name: pgq
           image:
             reference: ghcr.io/cnpg-extensions/pgq:3.5.2-202611301503-19-bookworm@sha256:f74ac9c3587698d8f123631e8bb0a6dd22ca2fe2e005a076a4010145d0fb4adc

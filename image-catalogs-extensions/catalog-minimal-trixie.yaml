@@ -235,7 +235,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgnodemx:2.0.1-202611220730-18-trixie@sha256:a265c1f0107e6117ee12263515a27c6fe8e42cf92bfcd7c825bca6e67db5e947
         - name: pgpcre
           image:
-            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611241627-18-trixie@sha256:41d81e39ab245aa9a05ca1a8126a1d189ef43dbd05a4957223e97f3c16ad475c
+            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611301530-18-trixie@sha256:1dc78e36c30215b514f982864aee3fad44eb8e6ec4314f862cfe4ba1f1987276
         - name: pgq
           image:
             reference: ghcr.io/cnpg-extensions/pgq:3.5.2-202611301503-18-trixie@sha256:aa2f407b79ccbc17b0907ac45352e428becebb52bd993d438a0f04f1024f8eaf
@@ -535,7 +535,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-19-trixie@sha256:4747e1573a0c8058d5117385c0d97b971874dda26e64d113938ef1c723de4d9a
         - name: pgpcre
           image:
-            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611241627-19-trixie@sha256:68cdb7454b44f74521c11ac8d54bdb78a7bc7a419def94accacd60c973a52875
+            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611301530-19-trixie@sha256:aec98f32db44d28f410637409f83ba8ec3c3a6d51fc933ea6ac1f648f037a7bb
         - name: pgq
           image:
             reference: ghcr.io/cnpg-extensions/pgq:3.5.2-202611301503-19-trixie@sha256:8cf354d3cfe2959d9fdf342799c09ba7df8927fe998efaf26298ab6449112c5e
