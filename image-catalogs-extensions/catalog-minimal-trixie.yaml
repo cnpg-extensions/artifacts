@@ -221,7 +221,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pglinter:2.0.0-202611160102-18-trixie@sha256:0719c518f322032220fef35d8c3462dfc04ccb9085b3e4300603b6638ec70159
         - name: pglogical
           image:
-            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-18-trixie@sha256:d2e8e54c302c7daf4fd9517562b30f0804d8ca079fe97849562db663f605b7be
+            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611302338-18-trixie@sha256:1b61a5528e5952b1e209296e43cc559be4e98309b205df049c3be8d284a2e9cf
         - name: pgmemcache
           image:
             reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-18-trixie@sha256:6ec38d6e39fc7da9900cf51c469eb95a43139c5af53edad35d763cc773a8739e
@@ -524,7 +524,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611300904-19-trixie@sha256:fe5e943439d8faedd24623d038c34f96daf3f53948b32672d53b49a238233eb0
         - name: pglogical
           image:
-            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-19-trixie@sha256:cf3897a6e7060c6098a2b03f72dd57d2552b01b89115088fb7134c7fb2a015c0
+            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611302338-19-trixie@sha256:7a30a6485794e2808da5f4ab66f23763c38125e0403930e45336d28771ef0762
         - name: pgmemcache
           image:
             reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-19-trixie@sha256:38b8d1ce867e3ca2664c7ab0171af8d9118254ee5c6be9349fdf31642309911b
