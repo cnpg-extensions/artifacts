@@ -244,10 +244,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202611301201-18-trixie@sha256:311c6583556c9182ab293dd7bd1035f0da78e45424458e4a4334d5723cd1aa0f
         - name: pgsentinel
           image:
-            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202611241824-18-trixie@sha256:2e88bee5fada14572639df379b36cf9d5a1c82ba39b512121f9ec9b2232903f6
+            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202611301541-18-trixie@sha256:3bfce0b7276ca292c174acf2af0ef9abfdb329434e40cbbfca53034f22e93f56
         - name: pgsphere
           image:
-            reference: ghcr.io/cnpg-extensions/pgsphere:1.5.2-202611271846-18-trixie@sha256:738e187fa615677a570db745d02c3b8aa2798743f324feabd133e45333d908de
+            reference: ghcr.io/cnpg-extensions/pgsphere:1.5.2-202611301543-18-trixie@sha256:1e4cf9928b2c4a0339ce02cc02a9bd69177a8882ff824e18d0b8b0b0f07e4757
           ld_library_path:
             - system
         - name: pgtap
@@ -544,10 +544,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202611301201-19-trixie@sha256:01f84f90761d09b2b8eea79f6a680b9ea398008f1f70b265241b5d882f09bd77
         - name: pgsentinel
           image:
-            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202611241824-19-trixie@sha256:e1d2e2831dafb3ef0bbaf64c63df175453ad4393ca60a66d1498e77a75f3495c
+            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202611301541-19-trixie@sha256:be8fea9bc2f93c4c36c2211be40b4f20c3c9532d29c3a49613169bb4ab09e218
         - name: pgsphere
           image:
-            reference: ghcr.io/cnpg-extensions/pgsphere:1.5.2-202611271846-19-trixie@sha256:8f826adec98e7a661174bdafb8ac6020be9d9d15b52f6145d1ce7f9ca7aeff63
+            reference: ghcr.io/cnpg-extensions/pgsphere:1.5.2-202611301543-19-trixie@sha256:61fbfd590fc4ce2a92b887deed47feda0ffedaa0b7127d96a8e5b953a4050e5b
           ld_library_path:
             - system
         - name: pgtap
