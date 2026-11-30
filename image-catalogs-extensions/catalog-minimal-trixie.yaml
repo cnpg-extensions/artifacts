@@ -229,7 +229,7 @@ spec:
             - system
         - name: pgmp
           image:
-            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611241603-18-trixie@sha256:d7d1d5b6518a9e24456b2e64a27fcfc9a39640416cdf63436bb574222c4b2c2d
+            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-18-trixie@sha256:1e217c7ac6ac683eea357a360bfd4f1cfd07c51c6077d7ee5ddbbe38810cbecc
         - name: pgnodemx
           image:
             reference: ghcr.io/cnpg-extensions/pgnodemx:2.0.1-202611220730-18-trixie@sha256:a265c1f0107e6117ee12263515a27c6fe8e42cf92bfcd7c825bca6e67db5e947
@@ -532,7 +532,7 @@ spec:
             - system
         - name: pgmp
           image:
-            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611241603-19-trixie@sha256:fb55cd175a12ecdd7572bdb7f18d708dadca1673bf6f5272c3b3220f459e410b
+            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-19-trixie@sha256:4747e1573a0c8058d5117385c0d97b971874dda26e64d113938ef1c723de4d9a
         - name: pgpcre
           image:
             reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611241627-19-trixie@sha256:68cdb7454b44f74521c11ac8d54bdb78a7bc7a419def94accacd60c973a52875

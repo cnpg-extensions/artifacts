@@ -219,7 +219,7 @@ spec:
             - system
         - name: pgmp
           image:
-            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611241603-18-bookworm@sha256:8ebda79a4e3fcbba0992e47e4c892fc07818036a858b90f57dc48e38131d4e34
+            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-18-bookworm@sha256:47260124ae520a2fe81618ae59722e1f1f44972b29c159dac15789280337cef0
         - name: pgnodemx
           image:
             reference: ghcr.io/cnpg-extensions/pgnodemx:2.0.1-202611220730-18-bookworm@sha256:35df479263f18871af1c97cfdd5c7f1552a76a6ab35e10499eabb0a225a512d4
@@ -512,7 +512,7 @@ spec:
             - system
         - name: pgmp
           image:
-            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611241603-19-bookworm@sha256:bbd0a53515a79e94eb0b6a8f0841d60e32eb309d1f69a8b6ea07c45888a32f84
+            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-19-bookworm@sha256:a47086b66354c997568d3ef9f57ef6f3cd278160ec848a8f21beca1731d2c4ee
         - name: pgpcre
           image:
             reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611241627-19-bookworm@sha256:bc5c99742f1c41cd74c179148739615af143dd51d1d1a76362608711763c9bd1
