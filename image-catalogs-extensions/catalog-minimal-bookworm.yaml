@@ -214,7 +214,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-18-bookworm@sha256:32f72ab76c5db41dbc6de0c656b501b7169a9c65ba72fb08537d79169040522d
         - name: pgmemcache
           image:
-            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611241608-18-bookworm@sha256:196a584f6ea5887ae22f56cdd584b91b561ac4b4a2db7ad85d8bf185b221f93e
+            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-18-bookworm@sha256:175948ea1041b8756f2416f74e93a481a367b5f7aba280d0ab81869c8338a2cc
           ld_library_path:
             - system
         - name: pgmp
@@ -507,7 +507,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-19-bookworm@sha256:1d5b0ddff700828614ed6c6a7256808ac500fea103ecfe9bd414d05f4f149a17
         - name: pgmemcache
           image:
-            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611241608-19-bookworm@sha256:ef1e0aab235a92ecd6d462018aecc5aa9265d23d43643032c34ef670030fc6d1
+            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-19-bookworm@sha256:f1470be7be72106c927155f137c2594310c620d99e0dc08bf9dffd2eb1ff5ecd
           ld_library_path:
             - system
         - name: pgmp

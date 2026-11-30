@@ -224,7 +224,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-18-trixie@sha256:d2e8e54c302c7daf4fd9517562b30f0804d8ca079fe97849562db663f605b7be
         - name: pgmemcache
           image:
-            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611241608-18-trixie@sha256:0477126772352345e2890983bc0d8da49a850c840321ecee5db5b6063100f9ad
+            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-18-trixie@sha256:6ec38d6e39fc7da9900cf51c469eb95a43139c5af53edad35d763cc773a8739e
           ld_library_path:
             - system
         - name: pgmp
@@ -527,7 +527,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-19-trixie@sha256:cf3897a6e7060c6098a2b03f72dd57d2552b01b89115088fb7134c7fb2a015c0
         - name: pgmemcache
           image:
-            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611241608-19-trixie@sha256:5748846a36ccdbb16425347c30687fddb39efd700d518a312bf925363a5c13ce
+            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-19-trixie@sha256:38b8d1ce867e3ca2664c7ab0171af8d9118254ee5c6be9349fdf31642309911b
           ld_library_path:
             - system
         - name: pgmp
