@@ -190,10 +190,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-18-bookworm@sha256:ddc5b06d963a513e33bd0a0f18145a659b3c02bfb577ea4527328e6797ef59d7
         - name: pg-uuidv7
           image:
-            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-18-bookworm@sha256:0144a43b3053913a8fe09ce0a2b57e19922999648070a46269b41a9e9f643463
+            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-18-bookworm@sha256:6d670eac5036bfdc8b1a7a9965db1619d1341268baa2cc7350b50c747d719fad
         - name: pg-wait-sampling
           image:
-            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611241625-18-bookworm@sha256:55dd979bdef2ebe17f0207d11ac254f74000f1acf8fdade880e480a165d62af3
+            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611300503-18-bookworm@sha256:94a63440e7fa4211753d7ee22de0f52844cd0978d143b6cda0ad5588a42acf88
         - name: pgaudit
           image:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202611251238-18-bookworm@sha256:1dbe786ea00fc266672af878474f2d1c4481c46e40767a23683f3309b7a0521b
@@ -486,10 +486,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-19-bookworm@sha256:66550dac237b9ddc4d0991f60260f580afc5e41c24541afdc1bd256efd978e82
         - name: pg-uuidv7
           image:
-            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-19-bookworm@sha256:28a5561d53ce9626420300e0e38b073d42bca63161aec04132fd5f8541ababb9
+            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-19-bookworm@sha256:3eda842c1c8384aebe842867b120d5d77e692d121c0267ceb67382e62f32cb60
         - name: pg-wait-sampling
           image:
-            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611241625-19-bookworm@sha256:beb6862c2470513902ee64d140038292ff7533c63bfa3564451d546a2af8af07
+            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611300503-19-bookworm@sha256:1047abc7a7acf893e5b1afb3326142ba88bb40ed6277581fcf45a88e68c357f8
         - name: pgaudit
           image:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202611251238-19-bookworm@sha256:96bbeaa574e1d640a8da1961d4fcea85ec3139acd0a34e36fbf7e1ce3a2fbe4a

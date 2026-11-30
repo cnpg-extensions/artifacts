@@ -200,10 +200,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-18-trixie@sha256:7a835eb3e45affbd13c0fb2ff33efb6b0c6f03ee18f99b803e4ce737e9233f9f
         - name: pg-uuidv7
           image:
-            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-18-trixie@sha256:b7c36c4348d02b510733d7552b1b7b64d8bf0ac52e319f4ee1ac39030047c778
+            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-18-trixie@sha256:903be2f5fb6bec76336d630b3e5b94f7eee10db90da2bf86f130f23216bbfc70
         - name: pg-wait-sampling
           image:
-            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611241625-18-trixie@sha256:a5e8987570ab9ba4fb56879de751630aa6ea11935296119640c7c05f24ceca9e
+            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611300503-18-trixie@sha256:501b7e9343ff6270e48cac62157a1779e6207b2554587accbbe39fe086dbfb37
         - name: pgaudit
           image:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202611251238-18-trixie@sha256:6c64b0c731e55d79ebca58465062922648a928016988b589018c2cbfc693ced6
@@ -506,10 +506,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-19-trixie@sha256:a9930592f3eed8e50449faa615435230e5f9c0b143f2bf9cd6bc458a8ced7213
         - name: pg-uuidv7
           image:
-            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-19-trixie@sha256:07d1b0a12324efaca6d8d3e6de8fb85eded503030a04d11bdcecd4eaa022ef3e
+            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-19-trixie@sha256:35766cc04aee6c5e64ceef345a880c383f39cfadb2b18f3527ab2f96c1c225d7
         - name: pg-wait-sampling
           image:
-            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611241625-19-trixie@sha256:6955e9b3ce0e634c3e689647fe4bb282cdaa0695a2eca3acb08cadbc88966109
+            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611300503-19-trixie@sha256:74b2a60370a1ddd2f71b9255621b0d32e721365fe9a1999f6ad6acdb28de4fe0
         - name: pgaudit
           image:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202611251238-19-trixie@sha256:682ff333bfbcdbffe658fe8e3ebcf5694a642d23d4685b84f72f352697569aeb
