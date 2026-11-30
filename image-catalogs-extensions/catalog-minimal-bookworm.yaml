@@ -199,10 +199,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202611251238-18-bookworm@sha256:1dbe786ea00fc266672af878474f2d1c4481c46e40767a23683f3309b7a0521b
         - name: pgextwlist
           image:
-            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611241824-18-bookworm@sha256:465c8e834aeba3eb8608a8782581e1f546acb8107a7e7a923c61b30d1109b010
+            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611300656-18-bookworm@sha256:579f00c1512cdd35da7deabfb902dacd6c388d0db02fc1aededa5e5baeb75613
         - name: pgfaceting
           image:
-            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611250352-18-bookworm@sha256:7b4fa9d534ed803e0b1b02fa675c7f168bd797077205c4b1eb8bd0cb80dfa92b
+            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-18-bookworm@sha256:f292a69d430bf9cc34174277d72fcf3e5c2b40235db16874c0e7051e655e517c
         - name: pgfincore
           image:
             reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611241824-18-bookworm@sha256:89f0e168b967e5db07bf2bec8b86271c048cd81996d922120db3b8da1985d033
@@ -495,10 +495,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202611251238-19-bookworm@sha256:96bbeaa574e1d640a8da1961d4fcea85ec3139acd0a34e36fbf7e1ce3a2fbe4a
         - name: pgextwlist
           image:
-            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611241824-19-bookworm@sha256:0b93ae21dc7b23117c7a7a50098280b37401befd9e613b1f8900da4c58d7d9da
+            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611300656-19-bookworm@sha256:5b4aa4a0531e833c416d813a406282796334c817451e127a1cd652af68ef21a7
         - name: pgfaceting
           image:
-            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611250352-19-bookworm@sha256:286fcbad72b658f679dfbe905c1aa158cfbfa491454f38c049027a8b96903eb8
+            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-19-bookworm@sha256:c31ed94a1c842c3e901ccc6ba797a04039e0b08b1dd3aaadebf4a5fba628d6ba
         - name: pgfincore
           image:
             reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611241824-19-bookworm@sha256:2bd52c1d964d57a2eb0355272a5c4cf51682bf821e09105cc983ad8295597eb1

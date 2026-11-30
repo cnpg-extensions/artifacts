@@ -209,10 +209,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202611251238-18-trixie@sha256:6c64b0c731e55d79ebca58465062922648a928016988b589018c2cbfc693ced6
         - name: pgextwlist
           image:
-            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611241824-18-trixie@sha256:affac958b759f1c4eae82d6be15081ce8e5d203b68a87ceeb2a47e30840383cc
+            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611300656-18-trixie@sha256:934cd2d858804d2e9374afa4e370e5dbfc94e40ba44d0f2dcdc80a82d5547fca
         - name: pgfaceting
           image:
-            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611250352-18-trixie@sha256:28274103abf756058ce08acade8ce91db5d52fb1715963fcd99e495b882d8678
+            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-18-trixie@sha256:02167875b63e62e522b267c11405cb9b8b4bb28cdcd2105a5b54a67ad839378f
         - name: pgfincore
           image:
             reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611241824-18-trixie@sha256:b482918d08366cb0ce264b0146c635e12f361261554d701bd325766ac6781e8a
@@ -515,10 +515,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202611251238-19-trixie@sha256:682ff333bfbcdbffe658fe8e3ebcf5694a642d23d4685b84f72f352697569aeb
         - name: pgextwlist
           image:
-            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611241824-19-trixie@sha256:cba0702b00ed974842fb4913cf7493f8812ca64e40250662cebadaefb905a9d3
+            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611300656-19-trixie@sha256:eb8b718938f27d0d7c82334403a083c99b95f1165486fa7c74f45e62e358e03f
         - name: pgfaceting
           image:
-            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611250352-19-trixie@sha256:b5326449191d52f1404512a8b671361edab786b99a01aef88db05d36726ae15e
+            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-19-trixie@sha256:d01f9875869583445ff027389e7f1bc18705729bbecd879d89e37f564a6531d1
         - name: pgfincore
           image:
             reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611241824-19-trixie@sha256:d40a645aa8e5662b30745d7c8e6ea8dae35007fc28ecf19c153c496bdb2e8c1a
