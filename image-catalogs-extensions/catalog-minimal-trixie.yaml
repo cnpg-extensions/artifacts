@@ -3,7 +3,7 @@ kind: ClusterImageCatalog
 metadata:
   name: postgresql-minimal-trixie
   labels:
-    images.cnpg.io/date: "20261123"
+    images.cnpg.io/date: "20261130"
     images.cnpg.io/family: postgresql
     images.cnpg.io/os: trixie
     images.cnpg.io/publisher: cnpg.io
@@ -11,13 +11,13 @@ metadata:
 spec:
   images:
     - major: 15
-      image: ghcr.io/cloudnative-pg/postgresql:15.20-202611230809-minimal-trixie@sha256:c9ead09c42cb0d72487eba4f0e46aefb8f3f768208ecbfc393aa5f3a1dd241eb
+      image: ghcr.io/cloudnative-pg/postgresql:15.20-202611300810-minimal-trixie@sha256:34a5726b8a144b9e8ba975cd862f1a21758cd739ca2c38b9af9ffc521ce714cd
     - major: 16
-      image: ghcr.io/cloudnative-pg/postgresql:16.16-202611230809-minimal-trixie@sha256:43b844cdfa727f567d4a8f66a348da909acd0ba5f0b263fd6248578510c6c81a
+      image: ghcr.io/cloudnative-pg/postgresql:16.16-202611300810-minimal-trixie@sha256:6b2642e8a327036affcd89b5844a774621131b346119634b777bc49dc329c716
     - major: 17
-      image: ghcr.io/cloudnative-pg/postgresql:17.12-202611230809-minimal-trixie@sha256:c6fba114bd9901f65d4ccfc2e0c6fb252ab134b775d7cbad1393fa1775e3a497
+      image: ghcr.io/cloudnative-pg/postgresql:17.12-202611300810-minimal-trixie@sha256:3bc61863eb51b3387a158060569d2512f75fbec6cf306ae8806b6bb9aeb8478c
     - major: 18
-      image: ghcr.io/cloudnative-pg/postgresql:18.7-202611230809-minimal-trixie@sha256:c8caac9817d2b5e5e66297a3ccf86d9fcbd68f097aa6cc00161d83f9635e88cc
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-202611300810-minimal-trixie@sha256:84dec7a9ef8f378ce785742f66dd5659ebcae8674c062298e74d8d3672dfebab
       extensions:
         - name: age
           image:
@@ -215,7 +215,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-18-trixie@sha256:02167875b63e62e522b267c11405cb9b8b4bb28cdcd2105a5b54a67ad839378f
         - name: pgfincore
           image:
-            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611241824-18-trixie@sha256:b482918d08366cb0ce264b0146c635e12f361261554d701bd325766ac6781e8a
+            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611300904-18-trixie@sha256:f496eff9a57dbae4107935bc59f508efcc54892fb163851610d426dc1b787fbb
         - name: pglinter
           image:
             reference: ghcr.io/cnpg-extensions/pglinter:2.0.0-202611160102-18-trixie@sha256:0719c518f322032220fef35d8c3462dfc04ccb9085b3e4300603b6638ec70159
@@ -373,7 +373,7 @@ spec:
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611271800-18-trixie@sha256:b7b1145ce798f3f30c1987628c249a7d29acc9a0562e6a11110d9efe9db41b88
     - major: 19
-      image: ghcr.io/cloudnative-pg/postgresql:19.0-202611230809-minimal-trixie@sha256:12688a494f25aa0b7e1e3cd1800abe85b427fd1a09c991668a48162e3431a2af
+      image: ghcr.io/cloudnative-pg/postgresql:19.0-202611300810-minimal-trixie@sha256:e2c68e4775e1972c499bfc4facb44dc9aa4c27da08cac638f47076d81d05be76
       extensions:
         - name: asn1oid
           image:
@@ -521,7 +521,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-19-trixie@sha256:d01f9875869583445ff027389e7f1bc18705729bbecd879d89e37f564a6531d1
         - name: pgfincore
           image:
-            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611241824-19-trixie@sha256:d40a645aa8e5662b30745d7c8e6ea8dae35007fc28ecf19c153c496bdb2e8c1a
+            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611300904-19-trixie@sha256:fe5e943439d8faedd24623d038c34f96daf3f53948b32672d53b49a238233eb0
         - name: pglogical
           image:
             reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611241613-19-trixie@sha256:cf3897a6e7060c6098a2b03f72dd57d2552b01b89115088fb7134c7fb2a015c0
