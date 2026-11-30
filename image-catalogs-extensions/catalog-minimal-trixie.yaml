@@ -194,10 +194,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-18-trixie@sha256:db7640b44b68dc6f0952b035594e89d885fa0d7e59ac9b6f08a767067c268a9e
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611242041-18-trixie@sha256:d7556ad3847518e8626ada2cca72e6031f1306018f18e2db6e9e42295facd6b7
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611300234-18-trixie@sha256:ffd8fd3e4fc39def024d2ab4a1a05b0f3f766d36d6f548f001655c4112928293
         - name: pg-track-settings
           image:
-            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611241602-18-trixie@sha256:92256f5c82451c824a7c0e291246887889596825fb77c55b30a84c93ad123df4
+            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-18-trixie@sha256:7a835eb3e45affbd13c0fb2ff33efb6b0c6f03ee18f99b803e4ce737e9233f9f
         - name: pg-uuidv7
           image:
             reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-18-trixie@sha256:b7c36c4348d02b510733d7552b1b7b64d8bf0ac52e319f4ee1ac39030047c778
@@ -500,10 +500,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-19-trixie@sha256:1d9a012f052a32e7f8e29118ab2d8237f57facd8b08f04ed7c84796d5e1a4372
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611242041-19-trixie@sha256:b417ddd84924def9b61317a3b11942e7b723e696fb6062bcd7a85a888eabd6f1
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611300234-19-trixie@sha256:c91cdf61a8e951b3ac7f52dc5be5ac47f5e12fd745a3e18209aaac14f0368276
         - name: pg-track-settings
           image:
-            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611241602-19-trixie@sha256:1faaed7556eaa6c4382e1c45cb82efceaa452ac3d32544c863f805268ad1b7ee
+            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-19-trixie@sha256:a9930592f3eed8e50449faa615435230e5f9c0b143f2bf9cd6bc458a8ced7213
         - name: pg-uuidv7
           image:
             reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-19-trixie@sha256:07d1b0a12324efaca6d8d3e6de8fb85eded503030a04d11bdcecd4eaa022ef3e

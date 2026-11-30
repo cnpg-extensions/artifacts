@@ -184,10 +184,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-18-bookworm@sha256:8e2acf0ffef56fb0452d7df852e832254f4a65b1e51832669b2155a7fb6dbc44
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611242041-18-bookworm@sha256:b54502a4edf459951cdafdc859a5a22224c98e203624e2ffbfa25ee5366a46db
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611300234-18-bookworm@sha256:f53073086746e16f20f04e28ae2f7b8ee0f78f016d79f2516358079da47536b0
         - name: pg-track-settings
           image:
-            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611241602-18-bookworm@sha256:ecdb55c02b688672acad72d15b3acd4ceca747bae7a394e7af4693898de3a317
+            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-18-bookworm@sha256:ddc5b06d963a513e33bd0a0f18145a659b3c02bfb577ea4527328e6797ef59d7
         - name: pg-uuidv7
           image:
             reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-18-bookworm@sha256:0144a43b3053913a8fe09ce0a2b57e19922999648070a46269b41a9e9f643463
@@ -480,10 +480,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202611241609-19-bookworm@sha256:9d927df70d5a9f31cfd4c3a1108526986642802fa7e8373f3de29c359ad5101e
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611242041-19-bookworm@sha256:1816f7be82acab1ded1f0441e5fc168442ffe0cb6e16244012d4c9ce7d309639
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202611300234-19-bookworm@sha256:2e65eb2facb037ab8ec5247d3506ffc3e540da2348d0ca55dff044aca3e88c36
         - name: pg-track-settings
           image:
-            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611241602-19-bookworm@sha256:0b5123013648efc447d724778041786de44ca5b82c66ddf80e123475b1749bc2
+            reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202611300236-19-bookworm@sha256:66550dac237b9ddc4d0991f60260f580afc5e41c24541afdc1bd256efd978e82
         - name: pg-uuidv7
           image:
             reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611241627-19-bookworm@sha256:28a5561d53ce9626420300e0e38b073d42bca63161aec04132fd5f8541ababb9
