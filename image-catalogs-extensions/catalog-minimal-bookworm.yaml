@@ -245,7 +245,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-18-bookworm@sha256:449b2d3bb31b6669f40e668d2b4453808c6bb1d14aef8460bfc06116f2c4e6ba
         - name: pgtt
           image:
-            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202611241612-18-bookworm@sha256:6b02f78d2c48a151c7a0ec6748a49ca40bd6a9a02623ad7667f27e65dd4a8cb1
+            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612011520-18-bookworm@sha256:55b5e7421311233d296c545e6cf3ac56137a298a04d57abc1e83b9f4bf296020
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-18-bookworm@sha256:2390b2240537b434c0a9b48aa5fb82b4b032ea884ebb8d2cd4b82a4747a0a981
@@ -271,7 +271,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-18-bookworm@sha256:b384958dd53451526fd46133fca6d5929d12b9d38706a6d8dd61a9dc00dac9b4
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202611241615-18-bookworm@sha256:43d21a5491a1c8921fdf71ab7cf8372cc37565d184b98c6b7be90dd37ed2150c
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011521-18-bookworm@sha256:744a9b7006ef8ae81d3a606c44b2b9246fa115095211db3220e90b0be29f385d
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:18.7-202611241608-18-bookworm@sha256:edcd8bd93686094cb7ac3ce46984097a7f41cad1dabfe4b9c9116c80cd90a377
@@ -535,7 +535,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-19-bookworm@sha256:42a0f902f6927c32fe89ec1b880a8f04bc1e7264eaacbee6469eeec4fe293cf7
         - name: pgtt
           image:
-            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202611241612-19-bookworm@sha256:53808a2d9d0d602328cc0be4175617bf76280925592ce02172f7dceb285fa7ba
+            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612011520-19-bookworm@sha256:765fa1602404b72c34412266d0a8ad6a406c9fb4ddc46b2f87ddcd1973b78dd4
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-19-bookworm@sha256:0fedb0e64df0cb54ad3eec146b97aba0889fbc8ac7faf722f3b74102ef9afc8a
@@ -547,7 +547,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-bookworm@sha256:a850ec9d13871b182b4342b09edd5a416d28f1404851a4c6b3cc07a37301ed3c
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202611241615-19-bookworm@sha256:e003ee0a5ec000c6ee6809632ea5310617b6025fab95ea3222ddbe5ad7571550
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011521-19-bookworm@sha256:2cef62a06c1611af706f7383b81b86017539c7160d9c7c11ef6a70e392b7e309
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:19.0-202611241608-19-bookworm@sha256:c28ace0a0efb0aea9d697cf90a3732870916e9c49b3af2654f4e2fa2abdaba8f
