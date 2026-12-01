@@ -88,7 +88,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/numeral:1.3-202611290154-18-trixie@sha256:1ed709d1b67535b6cbd03ea88b971b7da8a8310049dc16e3b35f74a668076825
         - name: orafce
           image:
-            reference: ghcr.io/cnpg-extensions/orafce:4.17.2-202611250255-18-trixie@sha256:92df35f8d00fa9dbc9b2ce75487898c7ab0b36e6e088648ce9e3000b3b30d43d
+            reference: ghcr.io/cnpg-extensions/orafce:4.17.3-202612011251-18-trixie@sha256:0e0065ff2109a529cdee7468362dc88b94da80741701fe3a06d28c957e06bb92
         - name: periods
           image:
             reference: ghcr.io/cnpg-extensions/periods:1.2.3-202611100018-18-trixie@sha256:a03ffda4dc65d99564fdb663899adb92be1bfe3a2b74073f40b50e831060e976
@@ -310,7 +310,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-18-trixie@sha256:aafc7feecd939b4aff92dba54cfd5306199a545eff60b9ddf5dc7804aa9cc051
         - name: powa
           image:
-            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202611241824-18-trixie@sha256:8f60febdd6787b1e3310ba864e4cf615eb4ce988181814a7a493cd10fb0bff0c
+            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612011250-18-trixie@sha256:f030fe13a39d0a211f76a445f091f7203b74c4ae20b89f2e95dbcbc5ff5bc8a7
         - name: prefix
           image:
             reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202611241627-18-trixie@sha256:0482c0df7095e6daeb669288e246f0db9bea2300a50cd959faccc9d634d90f6e
@@ -417,7 +417,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/numeral:1.3-202611290154-19-trixie@sha256:3a9aa8eaa2cf5c8c1d43ae6cdbb6985b39df141e23e9eedc3709c944e34209d2
         - name: orafce
           image:
-            reference: ghcr.io/cnpg-extensions/orafce:4.17.2-202611250255-19-trixie@sha256:15e247947d5d05e7e4509348b4098a584f17779662d72ef031c414e68052172c
+            reference: ghcr.io/cnpg-extensions/orafce:4.17.2-202612011251-19-trixie@sha256:9eaf0890f2679d12a5a90e1146b1630041b991a8cf6530c25deb56b5bf147ef7
         - name: pg-background
           image:
             reference: ghcr.io/cnpg-extensions/pg-background:2.0.3-202611290445-19-trixie@sha256:d55416414d8b161f2a23184dec14e02dd0194e583fb89a916f3fe6de44cb4bda
@@ -593,7 +593,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-19-trixie@sha256:423640ab8b408b2f6876402821f6ed21cecd97088d646a1bc031b812ea9c005e
         - name: powa
           image:
-            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202611241824-19-trixie@sha256:6f463027a5402e90ab83d7e792e0cf8e511a57defde66ce07b453ffd44041dac
+            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612011250-19-trixie@sha256:aae03cf5f0e23f625795f9d4976f86d95608bd50b79ebea514413f3c4bfca201
         - name: prefix
           image:
             reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202611241627-19-trixie@sha256:9ae4b08d0463439aa4469d5b7dd1668463e4f7f21d9904bcbce17b907d1e051e
