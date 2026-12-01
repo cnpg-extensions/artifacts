@@ -46,7 +46,7 @@ spec:
             - lib
         - name: extra-window-functions
           image:
-            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202611280312-18-trixie@sha256:10ae040e1ace7017975b53054f5d92cfaf0d2fcebb893c52c3f68e3bf2442411
+            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202612012144-18-trixie@sha256:e443d3e54e53b2de4dddefe43b443228ea4276eb4ea9e55b330e5f1ddd5d037a
         - name: first-last-agg
           image:
             reference: ghcr.io/cnpg-extensions/first-last-agg:0.1.4-202611100015-18-trixie@sha256:f9f36d4b945d1c19b18f51dfb38c684160ab964a33d8fc9af3331029dd9f97b7
@@ -386,7 +386,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-19-trixie@sha256:99b353ed021b536de2d71483f7b95bb316b9b59f8e22c56edbdc9d81d305abf1
         - name: extra-window-functions
           image:
-            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202611280312-19-trixie@sha256:24693aba3fe32dcaeab3de3a88dfab17359576a0c041598851e140cc73711bbe
+            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202612012144-19-trixie@sha256:d09ab0185df986ec3940a6b415c44cb638710c511cc6095bc09ed0cf8bbc8b51
         - name: h3
           image:
             reference: ghcr.io/cnpg-extensions/h3:4.2.3-202611280840-19-trixie@sha256:4879f6fa95f8784dabb028645f5d57f99dda672b881d6594f74ea61f5a37043e

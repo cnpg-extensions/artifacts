@@ -41,7 +41,7 @@ spec:
             - system
         - name: extra-window-functions
           image:
-            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202611280312-18-bookworm@sha256:512ba9a422bbc8621d1f61644b04d5fdc770437595bfb9ce39d8eb275d198f54
+            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202612012144-18-bookworm@sha256:e0c2715c65bb278d848ca59cf21c677f4f46cd65d627de36d1c35ce9f9170f95
         - name: first-last-agg
           image:
             reference: ghcr.io/cnpg-extensions/first-last-agg:0.1.4-202611100015-18-bookworm@sha256:dd1f15fd4ee47575a4a3c6017a326b779d7f29277355d90b718db132126ce04d
@@ -371,7 +371,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-19-bookworm@sha256:d94546310be6a316caf1f31efc3a2de3763512426a29fe5213d5eb4476b9e370
         - name: extra-window-functions
           image:
-            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202611280312-19-bookworm@sha256:34c1af30cff7bbc42f0b56fcba78190601c7633a1824356121b2a8e6281dd1bb
+            reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202612012144-19-bookworm@sha256:5b23f0774c16c092defdb155bd7f3a3406b409ddbf91f66bfb8912956c0f1fac
         - name: h3
           image:
             reference: ghcr.io/cnpg-extensions/h3:4.2.3-202611280840-19-bookworm@sha256:b087ed35abc012c4a874c6928cb2b658dafd6490d06baaa83d7b5470f956e992
