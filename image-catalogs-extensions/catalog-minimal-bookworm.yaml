@@ -315,7 +315,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-18-bookworm@sha256:8cc73ea701fb11dd44b42d896f9ae0638deb4f088fed441d93f56e2fc2464a8a
         - name: rational
           image:
-            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-18-bookworm@sha256:d63834eb3c61fb7c4cd35a9634169ae77a11e20906d6af9bea9c4c64c95212b5
+            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612011640-18-bookworm@sha256:07fcaea97ea2821846bc6cc926172d7644d5494b1b25eaaf2b89b954a5320ef7
         - name: roaringbitmap
           image:
             reference: ghcr.io/cnpg-extensions/roaringbitmap:1.3.0-202611242101-18-bookworm@sha256:08596c55d2f1151550326103c6f810dec55571712ca69b7e4b23f7469d671eb2
@@ -585,7 +585,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-19-bookworm@sha256:a853479a89240feedc8f25079923fc281d63f7be3c2c2d97adc186b1fca4d475
         - name: rational
           image:
-            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-19-bookworm@sha256:b90e18abf0c8bbb7a4b2e74be34341f8823ec1a337b24f5c8404c9e0e829bf53
+            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612011640-19-bookworm@sha256:2303e78aaa8d47982e16450555e8fd2737669dd83476d7127d237b45de82db87
         - name: roaringbitmap
           image:
             reference: ghcr.io/cnpg-extensions/roaringbitmap:1.3.0-202611242101-19-bookworm@sha256:3ded4ff4d8557e16da835e3b03851d26d03077d33257ff3075c85444214ec9b7

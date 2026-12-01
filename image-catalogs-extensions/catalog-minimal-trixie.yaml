@@ -325,7 +325,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-18-trixie@sha256:32fb4a34fc03183ca54e4650aa4ed3c1e0f33553cb1266cbbbe1692266be6196
         - name: rational
           image:
-            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-18-trixie@sha256:3c0d870e356dc5593e55f841a726f5d8f13058402628e15c656b0822b53e599c
+            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612011640-18-trixie@sha256:3be0e8d00f2622d4d80238fa22738a42a093ed7908c47e2af43e002cdf68e3ed
         - name: rdkit
           image:
             reference: ghcr.io/cnpg-extensions/rdkit:202503.1-202611100021-18-trixie@sha256:d6a45d15f7de5736fbcd6a30cf8f868e8c565052f22044e03734b13f38ee34ea
@@ -605,7 +605,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-19-trixie@sha256:eecbd42c57471f3ac53ef895fc49552a7e4242c2015442be53607807329efdbf
         - name: rational
           image:
-            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-19-trixie@sha256:29c7dfba0b993a11c3483ee712398ab5a06152aa88710ea1c98dd4c6f9dfaa27
+            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612011640-19-trixie@sha256:c096cb754ca3c8bc0c17fb992d55e7284cb4a863d7cc5c76f88691c67d80c740
         - name: roaringbitmap
           image:
             reference: ghcr.io/cnpg-extensions/roaringbitmap:1.3.0-202611242101-19-trixie@sha256:8673dd08f6d3b046b9504cdc1daad401d7f88d6d711b2b03c5aec7ceb68a7320
