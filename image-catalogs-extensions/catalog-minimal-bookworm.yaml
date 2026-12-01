@@ -242,7 +242,7 @@ spec:
             - system
         - name: pgtap
           image:
-            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202611241620-18-bookworm@sha256:df0a88bf7834c22467ccad257c43192aeb12315265385f28db491735868e2124
+            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-18-bookworm@sha256:449b2d3bb31b6669f40e668d2b4453808c6bb1d14aef8460bfc06116f2c4e6ba
         - name: pgtt
           image:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202611241612-18-bookworm@sha256:6b02f78d2c48a151c7a0ec6748a49ca40bd6a9a02623ad7667f27e65dd4a8cb1
@@ -532,7 +532,7 @@ spec:
             - system
         - name: pgtap
           image:
-            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202611241620-19-bookworm@sha256:2145e5b2663df90af9a943d9101847ef20392f95e88d73ac358dd11724bf0122
+            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-19-bookworm@sha256:42a0f902f6927c32fe89ec1b880a8f04bc1e7264eaacbee6469eeec4fe293cf7
         - name: pgtt
           image:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202611241612-19-bookworm@sha256:53808a2d9d0d602328cc0be4175617bf76280925592ce02172f7dceb285fa7ba

@@ -252,7 +252,7 @@ spec:
             - system
         - name: pgtap
           image:
-            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202611241620-18-trixie@sha256:569f02b56a8bd47c30e3c546b61a05b0052a2aaf94a7deb2485d8a8e1f558b8f
+            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-18-trixie@sha256:cc73ff2149aeab300a2605c6daff31aa8f6116e475e7b5d0a1dee4ceb9d65531
         - name: pgtt
           image:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202611241612-18-trixie@sha256:1968719e38de0de9575ca8bb6f3660c1e3859fe80544eb0a1d08f17bb8849d25
@@ -552,7 +552,7 @@ spec:
             - system
         - name: pgtap
           image:
-            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202611241620-19-trixie@sha256:e8dfdffd99464ecb6a1f1f7e73f780343baad94fb5cc4309e6a927169946095d
+            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-19-trixie@sha256:a0d11c1c056faea9ca4bb2e971d1bcd81760d7a36c1a40b8cacb84a34f1794f2
         - name: pgtt
           image:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202611241612-19-trixie@sha256:f7d5750a7c04d78b4a25a4476aa89d9e53349318eb3807f1be72e808a4854765
