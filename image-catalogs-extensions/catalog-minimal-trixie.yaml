@@ -27,7 +27,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202612012126-18-trixie@sha256:7a8c1f71191deeba228c2b7e47c455d54bb00841878f7507e9bbb3f4b6270dd7
         - name: credcheck
           image:
-            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202611271626-18-trixie@sha256:17cd1a46b5db6b70d748444e53f1187f179ac2078e3099fcc369cee132f6d383
+            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202612012140-18-trixie@sha256:81639c04784e76e3caa5079c71e33b8ad33f7bd047fee9f6238325ba914319cc
         - name: db2fce
           image:
             reference: ghcr.io/cnpg-extensions/db2fce:0.0.17-202611121823-18-trixie@sha256:b06475c6928d26ff233e661e5a91961fba618aa354f4c72cde957ef7c8fda27f
@@ -380,7 +380,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202612012126-19-trixie@sha256:7f00eddc69b56809d68c8261be955b89db2b7c61adec829e159990b012bf474e
         - name: credcheck
           image:
-            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202611271626-19-trixie@sha256:f535bc2bbec86368f30f91fed2682934985375b51da13358f1121e082a72b787
+            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202612012140-19-trixie@sha256:31e602528145a69b6dcb5e2073fccd716bbf0a5da5e48149d1275fb9dda9d2b7
         - name: debversion
           image:
             reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-19-trixie@sha256:99b353ed021b536de2d71483f7b95bb316b9b59f8e22c56edbdc9d81d305abf1

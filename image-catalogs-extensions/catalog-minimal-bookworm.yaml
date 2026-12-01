@@ -27,7 +27,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202612012126-18-bookworm@sha256:cdb548eff9564807cec0afcecb0279adc63a441974c69ea9a39309d174b478be
         - name: credcheck
           image:
-            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202611271626-18-bookworm@sha256:e47a00e4397087ccff087a6a059391be81b63b7f2ebbc4bd97439b9f5911719f
+            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202612012140-18-bookworm@sha256:d529bb40d64331918dd90f70f180f26c95830453a5ef08118e4c6b0e42ffd79c
         - name: db2fce
           image:
             reference: ghcr.io/cnpg-extensions/db2fce:0.0.17-202611121823-18-bookworm@sha256:4bbd6001a347de5a31f1879f1f23ea5ad8993423af9da2cf5af9d5f2cd685081
@@ -365,7 +365,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202612012126-19-bookworm@sha256:31404b75ddb27ba9e4cf595468b97ddbdde8bc892ed338cc84d93e397a42b4e3
         - name: credcheck
           image:
-            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202611271626-19-bookworm@sha256:081fede7cee62ccc83b2b78f7ece0bdecff736ebed98d3808aae975c05588174
+            reference: ghcr.io/cnpg-extensions/credcheck:6.0-202612012140-19-bookworm@sha256:1952b50a309d0239b64e88dd0903b00ae4589c5f77eb3a3be4cdfee3de016501
         - name: debversion
           image:
             reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-19-bookworm@sha256:d94546310be6a316caf1f31efc3a2de3763512426a29fe5213d5eb4476b9e370
