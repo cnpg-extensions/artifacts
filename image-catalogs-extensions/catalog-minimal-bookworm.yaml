@@ -271,7 +271,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-18-bookworm@sha256:b384958dd53451526fd46133fca6d5929d12b9d38706a6d8dd61a9dc00dac9b4
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011521-18-bookworm@sha256:744a9b7006ef8ae81d3a606c44b2b9246fa115095211db3220e90b0be29f385d
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011536-18-bookworm@sha256:3f300b027ee2fd18b66687387c0a8b5d71fff46260c0b06d0182b236e88fa0fe
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:18.7-202611241608-18-bookworm@sha256:edcd8bd93686094cb7ac3ce46984097a7f41cad1dabfe4b9c9116c80cd90a377
@@ -303,7 +303,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612011250-18-bookworm@sha256:c2317e6607f0707adb6d02c2169036c0087b7971c65e4387d8257dd6f901a857
         - name: prefix
           image:
-            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202611241627-18-bookworm@sha256:31c39f99c16585d8839359f55f71e76709ffb014acb632777021b5b003abf929
+            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612011618-18-bookworm@sha256:98039948c1328a1c643f5aab3f1b89a354a3ebb26a1790a920825062ed9bfddc
         - name: preprepare
           image:
             reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-18-bookworm@sha256:6365e382d6f069946efeb489710ff3cb7a6bed51c3258cb01abaf9d7e1aa363d
@@ -547,7 +547,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-bookworm@sha256:a850ec9d13871b182b4342b09edd5a416d28f1404851a4c6b3cc07a37301ed3c
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011521-19-bookworm@sha256:2cef62a06c1611af706f7383b81b86017539c7160d9c7c11ef6a70e392b7e309
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011536-19-bookworm@sha256:ad9badc83d67f3677037fd6d1774113f914a9f8ec258de80f99b1a9dd50d34f9
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:19.0-202611241608-19-bookworm@sha256:c28ace0a0efb0aea9d697cf90a3732870916e9c49b3af2654f4e2fa2abdaba8f
@@ -576,7 +576,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612011250-19-bookworm@sha256:8160f41d448a29b5619f25fc0127fb4dee26ce0b91e9bef60236a9999d745813
         - name: prefix
           image:
-            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202611241627-19-bookworm@sha256:4e4c1ecfbc9ea3f4f8af07611659c6e62aa452f29868609b8eb4656b34633a16
+            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612011618-19-bookworm@sha256:b1e4d299813cf00af71b9db470c9b2035fe3713c37703751ae9ed9ea096955f9
         - name: preprepare
           image:
             reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-19-bookworm@sha256:3a1bcd00119c7f7d17ff002df11f5c9447691209d4b6c9f127b2e876ef9de97a
