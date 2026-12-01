@@ -24,7 +24,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/age:1.8.0-202611130356-18-trixie@sha256:41588256f434bd5c3e4837c42b9da9c4d95fb935b24f0e04dbe2036b5206a71d
         - name: asn1oid
           image:
-            reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202611271623-18-trixie@sha256:0f303ff9418d17b7363a4d938a86ebb5959813d44643965c03b2a590db5e6aaf
+            reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202612012126-18-trixie@sha256:7a8c1f71191deeba228c2b7e47c455d54bb00841878f7507e9bbb3f4b6270dd7
         - name: credcheck
           image:
             reference: ghcr.io/cnpg-extensions/credcheck:6.0-202611271626-18-trixie@sha256:17cd1a46b5db6b70d748444e53f1187f179ac2078e3099fcc369cee132f6d383
@@ -33,7 +33,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/db2fce:0.0.17-202611121823-18-trixie@sha256:b06475c6928d26ff233e661e5a91961fba618aa354f4c72cde957ef7c8fda27f
         - name: debversion
           image:
-            reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202611271900-18-trixie@sha256:f1b141f8f5bbd6763e379e8199d36b1fedf51a7fb59dfc2bc7309ec51139b5ee
+            reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-18-trixie@sha256:5b358b39f1527cfb32be942c766d2d63d8de87c9fdd1198bdc7c5a3179a0249e
         - name: decoderbufs
           image:
             reference: ghcr.io/cnpg-extensions/decoderbufs:3.7.0-202611122323-18-trixie@sha256:6826a4eb3e15e3481d0f59b267e432adee9d48e6c39e3a45b88cc7152116eb9c
@@ -100,13 +100,13 @@ spec:
             reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202611301201-18-trixie@sha256:b48ee6aca74d976feafe19bc029b7872feb64bda4d1cfbaa24d67d120ffe0bb3
         - name: pg-cron
           image:
-            reference: ghcr.io/cnpg-extensions/pg-cron:1.6.8-202611271858-18-trixie@sha256:8aaaf85b702759ea5fabd38189e910898652f8043655ed68f1a25f292470895f
+            reference: ghcr.io/cnpg-extensions/pg-cron:1.6.8-202612012126-18-trixie@sha256:2bcf8e8c2c3a88ac200ab3207970fa6c3d1f39d3d8023115e02a88ec233476c0
         - name: pg-csv
           image:
             reference: ghcr.io/cnpg-extensions/pg-csv:1.0.2-202611291635-18-trixie@sha256:2f0b157544d8faa4fbee0fac1751e3e00bcfbb5edae13cedf18b823b8d477006
         - name: pg-dirtyread
           image:
-            reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202611280309-18-trixie@sha256:ad08cc0ceeb3e86c7de4b5e08f3c1ff627afd5a3cd323e25bdd5a301eb098f13
+            reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202612012131-18-trixie@sha256:f6ffbe188847095678e2618d237f910cbb79bffc72145c662ebb03fb0584a5ec
         - name: pg-duckdb
           image:
             reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.2-202611241557-18-trixie@sha256:52917d76360c034efe93da5ee3ec10d3ea56a27d40d2885b5a39433bc22d7f08
@@ -362,7 +362,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/timescaledb-oss:2.32.0-202611301201-18-trixie@sha256:ed7f34dd1689e1de50a645a5952cfc631b6f1285e3d464b4d81b56e994e91d9f
         - name: timestamp9
           image:
-            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012101-18-trixie@sha256:735b9f582f2114eace9105f4cad8adb1fe118883e125b59b8f95d0df43b85a7c
+            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012132-18-trixie@sha256:d4a65d4f0b2497caa13827aabe4fa43cb4938d756f2354a6750d56144c0a3cb4
         - name: toastinfo
           image:
             reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202611241824-18-trixie@sha256:f618e54af8db3ce631e0952c735423ef9aa37fd6fc3ee4a6ef7991e8facbb294
@@ -377,13 +377,13 @@ spec:
       extensions:
         - name: asn1oid
           image:
-            reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202611271623-19-trixie@sha256:8ef54b3835805e94300319c5b8236ca1c4534c3a56174e902e43c9f13f99e786
+            reference: ghcr.io/cnpg-extensions/asn1oid:1.6-202612012126-19-trixie@sha256:7f00eddc69b56809d68c8261be955b89db2b7c61adec829e159990b012bf474e
         - name: credcheck
           image:
             reference: ghcr.io/cnpg-extensions/credcheck:6.0-202611271626-19-trixie@sha256:f535bc2bbec86368f30f91fed2682934985375b51da13358f1121e082a72b787
         - name: debversion
           image:
-            reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202611271900-19-trixie@sha256:b4cdc295e8e4e6eb52d87568a3e4346f4126b049824f737b67f35eb16a574719
+            reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-19-trixie@sha256:99b353ed021b536de2d71483f7b95bb316b9b59f8e22c56edbdc9d81d305abf1
         - name: extra-window-functions
           image:
             reference: ghcr.io/cnpg-extensions/extra-window-functions:2.0-202611280312-19-trixie@sha256:24693aba3fe32dcaeab3de3a88dfab17359576a0c041598851e140cc73711bbe
@@ -426,13 +426,13 @@ spec:
             reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202611301201-19-trixie@sha256:42ff8604c20f3b80a28f35b589544ef747ba29b1d1b1812c6b7c9864163fb4ac
         - name: pg-cron
           image:
-            reference: ghcr.io/cnpg-extensions/pg-cron:1.6.8-202611271858-19-trixie@sha256:21d0d637a98e2d10601ad21467c48b31744cb45e0b49e7c9ab957cd1ba73a33a
+            reference: ghcr.io/cnpg-extensions/pg-cron:1.6.8-202612012126-19-trixie@sha256:65ccfd8bba0dba4cf6df8ddf39d76cbf932d25e54f32341605341b997cc1837e
         - name: pg-csv
           image:
             reference: ghcr.io/cnpg-extensions/pg-csv:1.0.2-202611291635-19-trixie@sha256:7867920eb77970cc3dafe86fd2387d829aa4688e4dbf2d8a2068db104ead2839
         - name: pg-dirtyread
           image:
-            reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202611280309-19-trixie@sha256:adb6c6cf17319db2adf80cd2537b8ba5bc28f8293afdeb9eb8192b507f6e762a
+            reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202612012131-19-trixie@sha256:5da8725256346d7b3b4800ba86f98c893297c770b9e10d70f49b21881fd05df9
         - name: pg-duckdb
           image:
             reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.2-202611241557-19-trixie@sha256:f1985a91f92d97a2493d679ce86de605de48a921c2397cd2ddb9fc79bbf74db9
@@ -626,7 +626,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-19-trixie@sha256:02342f20e194b0afea70de1426d98ad52416df4cda9de8e4656964b4b31f133c
         - name: timestamp9
           image:
-            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012101-19-trixie@sha256:d72b97e3c374e88625e91dda87528156c599244f240bb142d5a4d1b3f9a36847
+            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012132-19-trixie@sha256:951e00ddf47e4e3bf2f492ce67bd6590becbd83a0c511aad512145072f37073c
         - name: toastinfo
           image:
             reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202611241824-19-trixie@sha256:81ca0d498a7221944981bf9612b9fca8ee150093621703b2234b5c82da0e80d1
