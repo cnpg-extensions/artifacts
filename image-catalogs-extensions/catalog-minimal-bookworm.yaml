@@ -547,7 +547,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-bookworm@sha256:a850ec9d13871b182b4342b09edd5a416d28f1404851a4c6b3cc07a37301ed3c
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011536-19-bookworm@sha256:ad9badc83d67f3677037fd6d1774113f914a9f8ec258de80f99b1a9dd50d34f9
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011719-19-bookworm@sha256:f15bbf255724db8476d580308f9331832496094cb61f316937fd3f7ca4c176ef
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:19.0-202611241608-19-bookworm@sha256:c28ace0a0efb0aea9d697cf90a3732870916e9c49b3af2654f4e2fa2abdaba8f

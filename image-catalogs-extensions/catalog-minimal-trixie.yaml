@@ -567,7 +567,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-trixie@sha256:ca8e66a7e25d8d8b42a809d95d30b3b2bc9c17305a3a80d4cb4ed6b82ad3b90b
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011536-19-trixie@sha256:a3fe201d4cbfd57744b9479fc1183a98f43cf32b2a78a31ec18d885d9d86a83e
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011719-19-trixie@sha256:d1940720c738fc39811c917eb15f68e0c5dcd44eef52154fb03cd45d61612ca0
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:19.0-202611241608-19-trixie@sha256:45ef439a5cbb304ca5a0df10ba70c4eea5f4ebabd6703db32ad5c1212f1c6a6a
