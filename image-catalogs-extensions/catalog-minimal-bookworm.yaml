@@ -268,7 +268,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202611130704-18-bookworm@sha256:e373e7095f34406b4e6b763880b6fafc150958fcbc2d31e2c776e1bcf754f3a7
         - name: plproxy
           image:
-            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202611241618-18-bookworm@sha256:e7cf3b1e7c367eae67d497737687cd1174c2ed7182f9fc0642984464499a0c0a
+            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-18-bookworm@sha256:b384958dd53451526fd46133fca6d5929d12b9d38706a6d8dd61a9dc00dac9b4
         - name: plsh
           image:
             reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202611241615-18-bookworm@sha256:43d21a5491a1c8921fdf71ab7cf8372cc37565d184b98c6b7be90dd37ed2150c
@@ -544,7 +544,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.10.16-202611241626-19-bookworm@sha256:d8e3c63856031e5a5c828644afa66193c4812849ba0b7985b2650d22b5f3389f
         - name: plproxy
           image:
-            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202611241618-19-bookworm@sha256:3d55f1397cf820f7db3cda580a6a9743179738a0890433b58a728a2c6934b374
+            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-bookworm@sha256:a850ec9d13871b182b4342b09edd5a416d28f1404851a4c6b3cc07a37301ed3c
         - name: plsh
           image:
             reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202611241615-19-bookworm@sha256:e003ee0a5ec000c6ee6809632ea5310617b6025fab95ea3222ddbe5ad7571550

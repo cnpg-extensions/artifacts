@@ -278,7 +278,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202611130704-18-trixie@sha256:286f1341d0139336088428ad42ada312b58380b6d35c23ab1aaba5eb1fe53d20
         - name: plproxy
           image:
-            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202611241618-18-trixie@sha256:2fdcf81334ee87d4c0ed283d65f03bb0d87bbc10c3b300846869b7d62fc94cf1
+            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-18-trixie@sha256:3e2725daf0c028a8ff4ec17de820518aed6a6356a6d03688c9fff5ae07130199
         - name: plsh
           image:
             reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202611241615-18-trixie@sha256:8644b43bc6a7df7ff0ebb3cbb6fcdaaf9b8752279ea5544c64b548af721523a9
@@ -564,7 +564,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.10.16-202611241626-19-trixie@sha256:da4a09f08382ed9d693b77f1d723242f57f334af55b861265ecb6324a8bc73c2
         - name: plproxy
           image:
-            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202611241618-19-trixie@sha256:8d52847e837705006e1a831b3f4a5994e42ab0c330e2a97795bcaf453ca7a767
+            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-trixie@sha256:ca8e66a7e25d8d8b42a809d95d30b3b2bc9c17305a3a80d4cb4ed6b82ad3b90b
         - name: plsh
           image:
             reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202611241615-19-trixie@sha256:46cbdb82b0b8718129de7764685f32051e9795475600525361ccd18c0ee637a3
