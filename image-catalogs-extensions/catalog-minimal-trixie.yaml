@@ -617,7 +617,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-19-trixie@sha256:9afd64ce6da25d42f0a9204cb4041d07fcb4028fffb466ddb3dcf782d043f33b
         - name: show-plans
           image:
-            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-19-trixie@sha256:30e11137042895fb2d177371d5faf572275c70d409d56c44080a9cd93f037072
+            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-19-trixie@sha256:7a43ca49f52d0e7dcfb7f0703d8780be8360eb5c39d2c5ac9367ee429031990d
         - name: table-log
           image:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-19-trixie@sha256:62d1631c2b275bdddaf25b47db35d079dcb8cbbec1c52f6a9a708917449d38dc

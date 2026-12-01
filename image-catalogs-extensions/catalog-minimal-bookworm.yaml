@@ -330,7 +330,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-18-bookworm@sha256:4f9b61638c3bad45f6fc1b373178cfc50dae54d95b1c4303865b37af31acc422
         - name: show-plans
           image:
-            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-18-bookworm@sha256:f405ef07063a77efe8136cd991d9ef0d3f41953dc36200a53eb808b3b77555fb
+            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-18-bookworm@sha256:e363da9500103a4475b1a53e6032e970efa5e0852496281159a3cad08331c9fa
         - name: table-log
           image:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-18-bookworm@sha256:7c3ba534a1474c950954f63da9d6350770d7d59047ec5f441dfa231ac8af6615
@@ -597,7 +597,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-19-bookworm@sha256:c8cab376460a3eaa40dc02040918fc6a97adfafa86beec83791aeb97c38a6b8f
         - name: show-plans
           image:
-            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-19-bookworm@sha256:125ad11d03c092f9b6dd4b2c13b9682ca63cff10c2ec420d60682d3f6690e93a
+            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-19-bookworm@sha256:a4fcd87984860359cad4a3568b06b5c6d7b236a40aa63165c7432630d83927a6
         - name: table-log
           image:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-19-bookworm@sha256:af686e06ed7e9145a8edcfa757574aad649e04ea2387f7bbc252eab0cb8b3d4c
