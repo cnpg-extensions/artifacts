@@ -322,7 +322,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/prioritize:1.0.4-202611100020-18-trixie@sha256:c26cb14337d9fed56019a5eecd720e68813ecb6a4427240fcd916f8e5aa966a1
         - name: q3c
           image:
-            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202611241616-18-trixie@sha256:c9bcb22e7b98eed7e21b13255182d7d82d8a259c60a21af289ededee8410802d
+            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-18-trixie@sha256:32fb4a34fc03183ca54e4650aa4ed3c1e0f33553cb1266cbbbe1692266be6196
         - name: rational
           image:
             reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-18-trixie@sha256:3c0d870e356dc5593e55f841a726f5d8f13058402628e15c656b0822b53e599c
@@ -602,7 +602,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-19-trixie@sha256:4c1f8f09a9d7ec044f85114bb535b8c9bc6d695c5eddef01c64e9909fa710923
         - name: q3c
           image:
-            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202611241616-19-trixie@sha256:e05d79ac3f906d0ec99bdaae8c3ed8a2658995039512ef69a7f55481d2b8d71f
+            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-19-trixie@sha256:eecbd42c57471f3ac53ef895fc49552a7e4242c2015442be53607807329efdbf
         - name: rational
           image:
             reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-19-trixie@sha256:29c7dfba0b993a11c3483ee712398ab5a06152aa88710ea1c98dd4c6f9dfaa27

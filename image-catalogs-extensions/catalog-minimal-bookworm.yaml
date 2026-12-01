@@ -312,7 +312,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/prioritize:1.0.4-202611100020-18-bookworm@sha256:424a1f2bbb2dcbbbe2eb2e97015a8ec57aa5338973640b1b4fdf7ff211a93b89
         - name: q3c
           image:
-            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202611241616-18-bookworm@sha256:6a7f473c943df31587af3281393a6371b1672517b50787604cf3c52ba8bc72e8
+            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-18-bookworm@sha256:8cc73ea701fb11dd44b42d896f9ae0638deb4f088fed441d93f56e2fc2464a8a
         - name: rational
           image:
             reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-18-bookworm@sha256:d63834eb3c61fb7c4cd35a9634169ae77a11e20906d6af9bea9c4c64c95212b5
@@ -582,7 +582,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-19-bookworm@sha256:3a1bcd00119c7f7d17ff002df11f5c9447691209d4b6c9f127b2e876ef9de97a
         - name: q3c
           image:
-            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202611241616-19-bookworm@sha256:2906ec39bbeb3e3d88f323e3fd6f04875e72a5bab277f9e315685958da0a6dbb
+            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-19-bookworm@sha256:a853479a89240feedc8f25079923fc281d63f7be3c2c2d97adc186b1fca4d475
         - name: rational
           image:
             reference: ghcr.io/cnpg-extensions/rational:0.0.3-202611241617-19-bookworm@sha256:b90e18abf0c8bbb7a4b2e74be34341f8823ec1a337b24f5c8404c9e0e829bf53
