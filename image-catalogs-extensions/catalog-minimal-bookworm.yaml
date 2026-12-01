@@ -327,7 +327,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/semver:0.43.0-202611241557-18-bookworm@sha256:bcf779ba7cb7031491888d867be7f53339c2f13e5f7c0981030d12904b3f0c90
         - name: set-user
           image:
-            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202611241602-18-bookworm@sha256:ce7a8d2556f868c62c5388b56fb51e96ad6a4c3a538b8624490af09d3b105cce
+            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-18-bookworm@sha256:4f9b61638c3bad45f6fc1b373178cfc50dae54d95b1c4303865b37af31acc422
         - name: show-plans
           image:
             reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-18-bookworm@sha256:f405ef07063a77efe8136cd991d9ef0d3f41953dc36200a53eb808b3b77555fb
@@ -336,10 +336,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-18-bookworm@sha256:7c3ba534a1474c950954f63da9d6350770d7d59047ec5f441dfa231ac8af6615
         - name: tdigest
           image:
-            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202611241626-18-bookworm@sha256:08c47ebb3e5ea1d9a96f8debc5ca214fe78aff791fe8406b69996e47abe45677
+            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-18-bookworm@sha256:0f530902bb2163950815d0f2948cb4be84aa74e3d8664d7b230a04182d4dbd91
         - name: tds-fdw
           image:
-            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202611130713-18-bookworm@sha256:19fc41d219b4313615c40ec1735908468534a33b51be57ea4680a979ce81e47c
+            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202612012042-18-bookworm@sha256:58cb25e9f6099c706a2b9084a1add3b9d2ab292985f5d02559e88eb1ecd6536b
           ld_library_path:
             - system
         - name: timescaledb-oss
@@ -594,7 +594,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/semver:0.43.0-202611241557-19-bookworm@sha256:b9fae54931ad4990df0c9645ab27c97855bb3d676d677849c3f90320848d2e10
         - name: set-user
           image:
-            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202611241602-19-bookworm@sha256:46e0a5e7f6512467a69ebd26cd4ba85f6e51c01a13a726dbb793c51604cf8842
+            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-19-bookworm@sha256:c8cab376460a3eaa40dc02040918fc6a97adfafa86beec83791aeb97c38a6b8f
         - name: show-plans
           image:
             reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-19-bookworm@sha256:125ad11d03c092f9b6dd4b2c13b9682ca63cff10c2ec420d60682d3f6690e93a
@@ -603,7 +603,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-19-bookworm@sha256:af686e06ed7e9145a8edcfa757574aad649e04ea2387f7bbc252eab0cb8b3d4c
         - name: tdigest
           image:
-            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202611241626-19-bookworm@sha256:1d70fd6276d7b3d6d3af02fe6f70f9196a981820da34b7bc413583854ad322ff
+            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-19-bookworm@sha256:0e20b1d70f91b8a4fb7e65542b421278f9df0e68b24addbf7e86388c66f9e11c
         - name: timestamp9
           image:
             reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202611241824-19-bookworm@sha256:f77586269e5536ccade71c91d4f29e0618d77efe89a093b843036c82c08185a0

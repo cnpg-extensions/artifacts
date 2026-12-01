@@ -342,19 +342,19 @@ spec:
             reference: ghcr.io/cnpg-extensions/semver:0.43.0-202611241557-18-trixie@sha256:629859ce6fb2278ff06c69111214a26d56bdfbe91089a0a2bda55f6967431e6f
         - name: set-user
           image:
-            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202611241602-18-trixie@sha256:2a2f35b97f660791bc5c5a4008450e9821f3ededf8dfeb4546555cb97c623f5c
+            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-18-trixie@sha256:3c8b2c0010058cdac5cf9462041e2bf350a602ab7582ac346bc6943ca6b85bfe
         - name: show-plans
           image:
-            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-18-trixie@sha256:12b7b256b804ddb8434385bc1616235774398591660fb0731b8c325359a0d9d7
+            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-18-trixie@sha256:6bd7a17c8b95ad2b806bcac8b12e9ec9202b58202af85b58b0b2cdd4ced11e7c
         - name: table-log
           image:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-18-trixie@sha256:98f79bbdd1ef73a309c0f10655414b6cd4a23bb697e2abb8ee5f1e5d3719d4de
         - name: tdigest
           image:
-            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202611241626-18-trixie@sha256:7f35bfc319270b98f4d42ef25c059630f215870c000ba608703c3e8a4eaef5ff
+            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-18-trixie@sha256:5574cf8b2482c8afa02f30c29205ba1843139fb039a275678c4d12771bd8eedb
         - name: tds-fdw
           image:
-            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202611130713-18-trixie@sha256:a316866fb12b8dd94c6b4d2be84407ebfda060311d695b17b9b399d68ff51394
+            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202612012042-18-trixie@sha256:c2f9fbe6cf52a6b5d183517753bab468e18c7a7a404f274847c4b515e89cf927
           ld_library_path:
             - system
         - name: timescaledb-oss
@@ -614,7 +614,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/semver:0.43.0-202611241557-19-trixie@sha256:5f279396b6f883da236a75e586e1eb6a0c8109340e12e0beee57b0dbcb5cec46
         - name: set-user
           image:
-            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202611241602-19-trixie@sha256:054d83fa95b182295a923ce5081c63db777ddc2ab5f892de83c95f7b1dfddab4
+            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-19-trixie@sha256:9afd64ce6da25d42f0a9204cb4041d07fcb4028fffb466ddb3dcf782d043f33b
         - name: show-plans
           image:
             reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202611241601-19-trixie@sha256:30e11137042895fb2d177371d5faf572275c70d409d56c44080a9cd93f037072
@@ -623,7 +623,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-19-trixie@sha256:62d1631c2b275bdddaf25b47db35d079dcb8cbbec1c52f6a9a708917449d38dc
         - name: tdigest
           image:
-            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202611241626-19-trixie@sha256:ca74dbb1281aa6b3266155470abd4556a33df2607f8033face995fff19174fcf
+            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-19-trixie@sha256:02342f20e194b0afea70de1426d98ad52416df4cda9de8e4656964b4b31f133c
         - name: timestamp9
           image:
             reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202611241824-19-trixie@sha256:766fe051707eb3c420712bea31920cbe6300ea68998acd38288ff32f8b761401
