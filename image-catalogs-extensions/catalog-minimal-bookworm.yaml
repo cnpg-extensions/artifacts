@@ -379,7 +379,7 @@ spec:
             - system
         - name: hll
           image:
-            reference: ghcr.io/cnpg-extensions/hll:2.21-202611280842-19-bookworm@sha256:6f808e25f26ea6bb836bc8398ac8b9700488e748c36e1aef170c59b4c1e30455
+            reference: ghcr.io/cnpg-extensions/hll:2.21-202612020036-19-bookworm@sha256:f4b12f33b28e2f390c550bbbca220be7feb431020e2a8412939e4a77dd9ea49c
         - name: http
           image:
             reference: ghcr.io/cnpg-extensions/http:1.7.2-202612020033-19-bookworm@sha256:c935e3866c03b10f35e894cdb12e7c98be062eda2dbb6e4db1b3e6089e73b4f5

@@ -394,7 +394,7 @@ spec:
             - system
         - name: hll
           image:
-            reference: ghcr.io/cnpg-extensions/hll:2.21-202611280842-19-trixie@sha256:e68093989a64a18be740907bac89f8c43497a3ed7c68cb9e4b44b3beaa28d324
+            reference: ghcr.io/cnpg-extensions/hll:2.21-202612020036-19-trixie@sha256:21e7ff7734a5293ef753b6bcd27074eeb5bb3fbab6a362889ca51792ca11effd
         - name: http
           image:
             reference: ghcr.io/cnpg-extensions/http:1.7.2-202612020033-19-trixie@sha256:1e5a85480dc03d059895b7767eeb59fbcf0e4bb892a15561535cbbe00c10271e
