@@ -69,7 +69,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202612020034-18-bookworm@sha256:f8d1e7fac118b5c954fa03354dff0601016cecc15d6c33f2bc74833200117fc2
         - name: jsquery
           image:
-            reference: ghcr.io/cnpg-extensions/jsquery:1.2-202612012322-18-bookworm@sha256:de3d08554771e25704535e6e47f0dc7487de6714ac88d1601ba5831d1ca4b333
+            reference: ghcr.io/cnpg-extensions/jsquery:1.2-202612022217-18-bookworm@sha256:27147677a26e7cfda549d23db018fdacb50fa193b5423dd9b6ea291452b7d1f5
         - name: mimeo
           image:
             reference: ghcr.io/cnpg-extensions/mimeo:1.5.1-202612020032-18-bookworm@sha256:e654ecac1c258b771502afe34a69b59faa3bad9fb9c23c313f0e3c32b87e18cb
@@ -257,7 +257,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pljs:1.0.5-202611130700-18-bookworm@sha256:163236dfa1d679507e23756f3e23ed25a2ac30d0d2dcb3ff713f66e3ecfe3981
         - name: pllua
           image:
-            reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022142-18-bookworm@sha256:adc2bc32b6c7ef63249c1a60f152dd3fc967ebcb42859032b3436b648f99574f
+            reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022218-18-bookworm@sha256:03dfa185b129f4beef2910af0a1f0b8af578a4c9be324c811f3c0c9aab6e9f31
           ld_library_path:
             - system
         - name: plpgsql-check
@@ -265,7 +265,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-18-bookworm@sha256:428dc8c1d237df8bb3d860ef5c8e3a074098561eab8574e24ec874f6f9f6620b
         - name: plprofiler
           image:
-            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022153-18-bookworm@sha256:2b574a59b7f9767f4ac30eafac3ae8f102d76173d7da8f30e6793934adda5e91
+            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022217-18-bookworm@sha256:b9976d235829e55821948ebd9ae52f67c52505053edcbff4cacb9b3b194108c9
         - name: plproxy
           image:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-18-bookworm@sha256:bb6f4c1e15e5d5e076842d116c5ea0ea75f24aedfa8517d41bf38f168e97eff9
@@ -284,7 +284,7 @@ spec:
               value: ${image_root}/share/tcl8.6
         - name: pointcloud
           image:
-            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022151-18-bookworm@sha256:635294cb401c185e8e72191dead2a0b71b4d22262400074dcf03446e497aa72e
+            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-18-bookworm@sha256:20ae195edbfc898aaa1433232f68023420b55ac69a36037ea669efd091c1be25
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202611301201-18-bookworm@sha256:ffd58f2eb3a5ce882a2dbc5ca09b287ab5bbc21d6f30d8059c59e206e604070d
@@ -339,7 +339,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612020648-18-bookworm@sha256:3b224ac9dceb238665ef43d73ffaeb18a7cb3c5511f6892c88234605dea87021
         - name: tds-fdw
           image:
-            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202612012042-18-bookworm@sha256:58cb25e9f6099c706a2b9084a1add3b9d2ab292985f5d02559e88eb1ecd6536b
+            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202612022217-18-bookworm@sha256:28d2b556cb44ca566c28babf07a79914651f1fe1c1cf14a74ae35e3dd3595a47
           ld_library_path:
             - system
         - name: timescaledb-oss
@@ -394,6 +394,9 @@ spec:
         - name: ip4r
           image:
             reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202612020034-19-bookworm@sha256:e1714b9107eb8eb7e4a23a9c0cc0d49f8d0823d7aaeea60d91ab1de28dc56f92
+        - name: jsquery
+          image:
+            reference: ghcr.io/cnpg-extensions/jsquery:1.2-202612022217-19-bookworm@sha256:abc4410809f79e4251cb51d1f38e201abcac86b59d54689d0901c6129a166d75
         - name: mimeo
           image:
             reference: ghcr.io/cnpg-extensions/mimeo:1.5.1-202612020032-19-bookworm@sha256:5cff5c3905687615bf6431be6cd1e426bea4abf0b95b8f29375839c66820384e
@@ -542,9 +545,17 @@ spec:
         - name: pldebugger
           image:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-19-bookworm@sha256:93efbda8943d14cf90468b6ed1295e77998aafcf5354ac9a6bc5e0f8fd27f985
+        - name: pllua
+          image:
+            reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022218-19-bookworm@sha256:fe6376a850184152c6a2a644f9880283f942760e18b0b92364fe37f2c6402a90
+          ld_library_path:
+            - system
         - name: plpgsql-check
           image:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-19-bookworm@sha256:21660ed906c9458f119a5e239bfc051499eda4eeb7382d78e1deae56ddb8c802
+        - name: plprofiler
+          image:
+            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022217-19-bookworm@sha256:6a5eea1024423f311b0ffcf677ee872ccef5a1477035e7163778bcaae9b19f75
         - name: plproxy
           image:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-19-bookworm@sha256:ac2c9624cfb834eb29ab5d118bcb09fe6f7017d7ffdf0d8e4ab41b9f5b4f9d12
@@ -561,6 +572,9 @@ spec:
               value: ${image_root}/share/tcl8.6/tcl8
             - name: TCL_LIBRARY
               value: ${image_root}/share/tcl8.6
+        - name: pointcloud
+          image:
+            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-19-bookworm@sha256:5ecbdc40e16311dc95a8764ea1414e9ee5c0989abbd194d7f834996d8a650087
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202611301201-19-bookworm@sha256:f88ea15b6cf4334adc552bf6e400bfeeac6ddf75fad44e2114bb6aefce4f1457
@@ -607,6 +621,11 @@ spec:
         - name: tdigest
           image:
             reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612020648-19-bookworm@sha256:8ed463ecfb36f61d8175065c2e9fbbe7b2b41ee5ae6c59f9bc90bc3f7761d765
+        - name: tds-fdw
+          image:
+            reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202612022217-19-bookworm@sha256:4d0fd798d137e4b0d8ce13570d7572f42d582c0a86eaaefb5248dac3297d2f61
+          ld_library_path:
+            - system
         - name: timestamp9
           image:
             reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612020608-19-bookworm@sha256:85610f7347dbd3ec3116b446594abe608f2493c402bbf66c326381d48f884ca8
