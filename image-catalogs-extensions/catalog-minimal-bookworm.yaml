@@ -451,7 +451,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-19-bookworm@sha256:2a5a3d95f85e031575b8d91d396b70afd493aa68a92bbeb50b00cc45e48bbbc2
         - name: pg-repack
           image:
-            reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202612011727-19-bookworm@sha256:7d1548ff162044a24ed1170c0a625e640ed08553aa833d4797b5a6fc59629719
+            reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202612020328-19-bookworm@sha256:2def3ac5dc5a4d042354e5c4486dc6b19d0fdd1c3a5b2d051e325b7cb2395467
         - name: pg-rewrite
           image:
             reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202612020156-19-bookworm@sha256:d3cd451cdcaf1807e51b350a6355695652d414753b84116d37ccdb653b4a9b68

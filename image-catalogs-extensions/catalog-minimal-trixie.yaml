@@ -471,7 +471,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-19-trixie@sha256:5ed239c3bfa61b1ec23b421e42da10e6866c128f028b4cac6a11966043a30e83
         - name: pg-repack
           image:
-            reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202612011727-19-trixie@sha256:a8a34b7c86b0487fc2e322bd809447579dc90e7b8a0c51cc1711500f00cb14ec
+            reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202612020328-19-trixie@sha256:e678928c815bd2ff117756e7280a4e3353c78890ff8b33eed7b4d479a6661a61
         - name: pg-rewrite
           image:
             reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202612020156-19-trixie@sha256:5e4dd4ff97e967bc25637b593e220e64536d4648ba512c64cfa6c67bfd2260d7
