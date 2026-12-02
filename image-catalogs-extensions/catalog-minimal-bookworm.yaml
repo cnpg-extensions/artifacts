@@ -172,7 +172,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202612020156-18-bookworm@sha256:62b99faa46f85d748c75cf0213c83c16728702db074b296e0a07791b56bb4d07
         - name: pg-stat-log
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202612012322-18-bookworm@sha256:21cc66d144a51c1ea861b04d13549ffb177022cb56a5a2d675846cad930678a0
+            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202612020606-18-bookworm@sha256:eea0cbfa5cfc610bc561212b0f55d9238c53fffb183a74d64b4132602f17b092
         - name: pg-stat-plans
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202612020156-18-bookworm@sha256:78727c7f9134f13ffee083ac323d017c778eeeabecbc312f5eee0b229d854ce6
@@ -181,7 +181,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202612020157-18-bookworm@sha256:25e6ffe1946fe6837484463b47eeeafd72f47ac3e53da329ee331639ddc7d2b6
         - name: pg-statviz
           image:
-            reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612012059-18-bookworm@sha256:49cfd6500b61bfa723c80f123332dd812b5af34c347be96f84ebf7182ad950fe
+            reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-18-bookworm@sha256:0ac43c797272866ad2c56c48cda64e5c7cff7426741b0be9b9d416123d03e703
         - name: pg-textsearch
           image:
             reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612020157-18-bookworm@sha256:442c87d6be24da067e9a138541a93d71afb310446202591e45afee71d0b1e59c
@@ -190,7 +190,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-18-bookworm@sha256:b5966d1a1b27330784ca6371fecdad3518054fe7ec4641774e5dcc1442dda9e9
         - name: pg-uuidv7
           image:
-            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-18-bookworm@sha256:6d670eac5036bfdc8b1a7a9965db1619d1341268baa2cc7350b50c747d719fad
+            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.8.0-202612020648-18-bookworm@sha256:7d00b7a6d74fcebd710e978862d82c92b60647d64da103f2d012925bbf521a40
         - name: pg-wait-sampling
           image:
             reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202612020326-18-bookworm@sha256:1c054febf9365cf9ab8663ecbd0b9ea228da3e197998a634f0d510beccf1bd57
@@ -245,13 +245,13 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612020242-18-bookworm@sha256:1b6a9deb47bb15532839ee1580a7f277aa836a410c0a1337e135219d7330ffc1
         - name: pgtt
           image:
-            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612011520-18-bookworm@sha256:55b5e7421311233d296c545e6cf3ac56137a298a04d57abc1e83b9f4bf296020
+            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612020521-18-bookworm@sha256:b2043d3b57c02434ea9e819005fa3273e0102ad59469e324dda50fe307f1b147
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-18-bookworm@sha256:2390b2240537b434c0a9b48aa5fb82b4b032ea884ebb8d2cd4b82a4747a0a981
         - name: pldebugger
           image:
-            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.10-202612020006-18-bookworm@sha256:858c8487a87e6b0e0ed8950d0e18b5e4eebaeac3e50e87f4c61bf60eb83a746e
+            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612020706-18-bookworm@sha256:f5d290d538b0fe768a27de8efba5f063c9e56e62ec1f1846d9d7036aaeb88582
         - name: pljs
           image:
             reference: ghcr.io/cnpg-extensions/pljs:1.0.5-202611130700-18-bookworm@sha256:163236dfa1d679507e23756f3e23ed25a2ac30d0d2dcb3ff713f66e3ecfe3981
@@ -262,7 +262,7 @@ spec:
             - system
         - name: plpgsql-check
           image:
-            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.10.16-202611241626-18-bookworm@sha256:2e64f423c023e8e116a6b55e7aaecbed056547bd1831f794093afbcef331bd85
+            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-18-bookworm@sha256:428dc8c1d237df8bb3d860ef5c8e3a074098561eab8574e24ec874f6f9f6620b
         - name: plprofiler
           image:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202611130704-18-bookworm@sha256:e373e7095f34406b4e6b763880b6fafc150958fcbc2d31e2c776e1bcf754f3a7
@@ -271,7 +271,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-18-bookworm@sha256:bb6f4c1e15e5d5e076842d116c5ea0ea75f24aedfa8517d41bf38f168e97eff9
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011719-18-bookworm@sha256:bd4600852ac5752bb05e83ae6250e41d0b869de463c6215fffff45c5798a7f5c
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612020522-18-bookworm@sha256:eedf817c01dd5e725367750a6892ad7ac9e8d34ee96a8300eced0d8df1d744d6
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:18.7-202611241608-18-bookworm@sha256:edcd8bd93686094cb7ac3ce46984097a7f41cad1dabfe4b9c9116c80cd90a377
@@ -303,10 +303,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-18-bookworm@sha256:4ad9a1cc92b762282b69c328c87c63f5204bd4a8aaa835be25051191600b6620
         - name: prefix
           image:
-            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612011618-18-bookworm@sha256:98039948c1328a1c643f5aab3f1b89a354a3ebb26a1790a920825062ed9bfddc
+            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612020522-18-bookworm@sha256:39c0d410c7cd1d8c9fc98c27eba7aea9206936915d965a99a66f876a6462b9bb
         - name: preprepare
           image:
-            reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-18-bookworm@sha256:6365e382d6f069946efeb489710ff3cb7a6bed51c3258cb01abaf9d7e1aa363d
+            reference: ghcr.io/cnpg-extensions/preprepare:0.10-202612020705-18-bookworm@sha256:44be3a8b08e2c2e214b6b2673e77cb2d52967e2ef25b409b19179e8b8591e852
         - name: prioritize
           image:
             reference: ghcr.io/cnpg-extensions/prioritize:1.0.4-202611100020-18-bookworm@sha256:424a1f2bbb2dcbbbe2eb2e97015a8ec57aa5338973640b1b4fdf7ff211a93b89
@@ -327,16 +327,16 @@ spec:
             reference: ghcr.io/cnpg-extensions/semver:0.43.0-202612020328-18-bookworm@sha256:45a6700889dd41776807f1e3baaea6e01c024d1cc17e2a86d146877785875782
         - name: set-user
           image:
-            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-18-bookworm@sha256:4f9b61638c3bad45f6fc1b373178cfc50dae54d95b1c4303865b37af31acc422
+            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612020648-18-bookworm@sha256:b8abe168cb18d282d7a7c0a828106f813e367a6cfdf00e8594eb01af1200137e
         - name: show-plans
           image:
-            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-18-bookworm@sha256:e363da9500103a4475b1a53e6032e970efa5e0852496281159a3cad08331c9fa
+            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612020648-18-bookworm@sha256:3069e6e4cd1911d24b89d84ab861171002050e7ea8bdadf19380f48b4a38b6f3
         - name: table-log
           image:
-            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202612012321-18-bookworm@sha256:7e8d2668350f2dfb5ff87ea20fdf84e1ff77de7dbc1a48948c5731f9eb70c90c
+            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202612020608-18-bookworm@sha256:5bead97a4851e6dbb898fac7d2099deebecf3b7f2d000ef48cbd31feb9e97b8b
         - name: tdigest
           image:
-            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-18-bookworm@sha256:0f530902bb2163950815d0f2948cb4be84aa74e3d8664d7b230a04182d4dbd91
+            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612020648-18-bookworm@sha256:3b224ac9dceb238665ef43d73ffaeb18a7cb3c5511f6892c88234605dea87021
         - name: tds-fdw
           image:
             reference: ghcr.io/cnpg-extensions/tds-fdw:2.0.5-202612012042-18-bookworm@sha256:58cb25e9f6099c706a2b9084a1add3b9d2ab292985f5d02559e88eb1ecd6536b
@@ -347,13 +347,13 @@ spec:
             reference: ghcr.io/cloudnative-pg/timescaledb-oss:2.32.0-202611301201-18-bookworm@sha256:c21f015fafb9160f7af905f01b8f934fcfa493eb268bdf086c7e0b931a6f370d
         - name: timestamp9
           image:
-            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012132-18-bookworm@sha256:e52cffc24e8d33ded7ea0fe5ffd3a2afcbf6660e4ea91b4c2b1faafcbaf91822
+            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612020608-18-bookworm@sha256:ca685fee522546f73bbaae95af6de4628348892ddd978cb789dbf559046b40b1
         - name: toastinfo
           image:
-            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612012321-18-bookworm@sha256:98380f22cf08e7f47ef3dab475a1668e8f5b0761184a4bf3dcfb957e7c658140
+            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612020607-18-bookworm@sha256:f1a8366b9e835ca4f9bf0097132c75be780049c7ccdc70ad32cbf900876f4a57
         - name: unit
           image:
-            reference: ghcr.io/cnpg-extensions/unit:7.10-202611241624-18-bookworm@sha256:5689277318324bf464d33b0f57c399bbcf6842296c56afb13414bb37c6df0ffe
+            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020648-18-bookworm@sha256:625063519c2011b19e29af87cc5291203059c74b11cfc67fbbb92e24ee8ccfba
         - name: wal2json
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-18-bookworm@sha256:98ff04956c98aabbd2ef28c4bd2500d6ea735bb9e2487402002089cf06025e99
@@ -468,7 +468,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202612020156-19-bookworm@sha256:a1314cb85c4d9864dcf8e7ec3903ef179119ea8792578dc20cd3465a57fde331
         - name: pg-stat-log
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202612012322-19-bookworm@sha256:8d454966e6cc4c3c8b0704d356c05b40356f4d5275f592fad21b30251dffb5e4
+            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202612020606-19-bookworm@sha256:f65d995e6f3280c5e3c612b28e7924db5be1d37f0952581ebfea2ba1ae5b4ddd
         - name: pg-stat-plans
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202612020156-19-bookworm@sha256:cfb7218c5924ff21d43f9dab240614000ee745f6b470eff393d5e0593513ca65
@@ -477,7 +477,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202612020157-19-bookworm@sha256:a70982a533ae3bb2fff1f7d188cda59edb45efb81c861eb15754c74fd88f8ff2
         - name: pg-statviz
           image:
-            reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612012059-19-bookworm@sha256:f9d0c1ac5cea25df863444323a6838e1a1efbe883bcb9e36967582b2523484b1
+            reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-19-bookworm@sha256:39d28e49f297d70943f0d77188a9aa4a1b542424994568a4e1e9547e1dc775f6
         - name: pg-textsearch
           image:
             reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612020157-19-bookworm@sha256:99f10803fe6b3515132b63d31ae13df3ed53ba688e5bb01df27f471f4c461d31
@@ -486,7 +486,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-19-bookworm@sha256:5bce0a4809d4875f879fa598eaaca1d10adf7255c507cecb5bfe5e2809ce4b54
         - name: pg-uuidv7
           image:
-            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-19-bookworm@sha256:3eda842c1c8384aebe842867b120d5d77e692d121c0267ceb67382e62f32cb60
+            reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.8.0-202612020648-19-bookworm@sha256:713365dd761895ba6be65885ef288a5e797df2f7def1b9fb1c2dfc03ed0ba47f
         - name: pg-wait-sampling
           image:
             reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202612020326-19-bookworm@sha256:6f38cd018920708c746cdb76789aac8f5e81ecda45952fde220e82e982be8e30
@@ -535,22 +535,22 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612020242-19-bookworm@sha256:fc9384dc68767eb495b3bd1b24a60a70cffc77b4a9eb92fc8e7bbffaa4843137
         - name: pgtt
           image:
-            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612011520-19-bookworm@sha256:765fa1602404b72c34412266d0a8ad6a406c9fb4ddc46b2f87ddcd1973b78dd4
+            reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612020521-19-bookworm@sha256:f87dac6d2de20976bdf1ff4b26c745d0803a02aaa52f62363f7ef997d6cfe597
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-19-bookworm@sha256:0fedb0e64df0cb54ad3eec146b97aba0889fbc8ac7faf722f3b74102ef9afc8a
         - name: pldebugger
           image:
-            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612020006-19-bookworm@sha256:18adf1abe7f2b7e57816f37fc22c523a31f991d44cb012a7d4a20ab75e55d00a
+            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612020706-19-bookworm@sha256:14e660da3d527ca0a2dd8f5af0136d55e843a54133d403cf1441eac8872673f6
         - name: plpgsql-check
           image:
-            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.10.16-202611241626-19-bookworm@sha256:d8e3c63856031e5a5c828644afa66193c4812849ba0b7985b2650d22b5f3389f
+            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-19-bookworm@sha256:21660ed906c9458f119a5e239bfc051499eda4eeb7382d78e1deae56ddb8c802
         - name: plproxy
           image:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-19-bookworm@sha256:ac2c9624cfb834eb29ab5d118bcb09fe6f7017d7ffdf0d8e4ab41b9f5b4f9d12
         - name: plsh
           image:
-            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011719-19-bookworm@sha256:f15bbf255724db8476d580308f9331832496094cb61f316937fd3f7ca4c176ef
+            reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612020522-19-bookworm@sha256:120a7eea5d378d5472280e4e5e968197146a50ca39ca24380c24bb91249bed3b
         - name: pltcl
           image:
             reference: ghcr.io/cnpg-extensions/pltcl:19.0-202611241608-19-bookworm@sha256:c28ace0a0efb0aea9d697cf90a3732870916e9c49b3af2654f4e2fa2abdaba8f
@@ -579,10 +579,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-19-bookworm@sha256:e08a82eea7765486f0c15b5a0c1c727e9df06f6535efd4b19ab4743ff3617bb8
         - name: prefix
           image:
-            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612011618-19-bookworm@sha256:b1e4d299813cf00af71b9db470c9b2035fe3713c37703751ae9ed9ea096955f9
+            reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612020522-19-bookworm@sha256:736469d62b1cd2b2b683fe3e676bb2c50c0fd0c07f3597d8acdd11e496875cd2
         - name: preprepare
           image:
-            reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-19-bookworm@sha256:3a1bcd00119c7f7d17ff002df11f5c9447691209d4b6c9f127b2e876ef9de97a
+            reference: ghcr.io/cnpg-extensions/preprepare:0.10-202612020705-19-bookworm@sha256:6105a68424c4aa8cfaa4ea401d9ce1b073bf588bbf5791d70c8ce2ddae1e545a
         - name: q3c
           image:
             reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612020328-19-bookworm@sha256:9f0a17cd73a94493fdefb36a1dec17c70998b27fd3fc9c6ddf97fc08814836cb
@@ -597,25 +597,25 @@ spec:
             reference: ghcr.io/cnpg-extensions/semver:0.43.0-202612020328-19-bookworm@sha256:57e7200572253de0fbaaa03b83e1110f5660002d33d1abe493f84e100c0c11b9
         - name: set-user
           image:
-            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-19-bookworm@sha256:c8cab376460a3eaa40dc02040918fc6a97adfafa86beec83791aeb97c38a6b8f
+            reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612020648-19-bookworm@sha256:ca36167debb7fd1485f77082d87cdeaac246808d04a4db6efe5cc58f4bb9658b
         - name: show-plans
           image:
-            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-19-bookworm@sha256:a4fcd87984860359cad4a3568b06b5c6d7b236a40aa63165c7432630d83927a6
+            reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612020648-19-bookworm@sha256:09d38f16cb7634dd37c6a54f4747347d485f2da7bcfed6d58d9ae377831061a1
         - name: table-log
           image:
-            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202612012321-19-bookworm@sha256:af9348593929d4b1045702ac8b39a8026f05a8bde8973029573fba8b9b81b129
+            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202612020608-19-bookworm@sha256:3a57b0d848609aa5f6f4418dd12472e4a06c2dc871a7597dcd8f42a2bed0e6fc
         - name: tdigest
           image:
-            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-19-bookworm@sha256:0e20b1d70f91b8a4fb7e65542b421278f9df0e68b24addbf7e86388c66f9e11c
+            reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612020648-19-bookworm@sha256:8ed463ecfb36f61d8175065c2e9fbbe7b2b41ee5ae6c59f9bc90bc3f7761d765
         - name: timestamp9
           image:
-            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012132-19-bookworm@sha256:68c93d7a6a7aa1b406f8f53cb91f9e23975b64700bfb224525279bfb0837dd46
+            reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612020608-19-bookworm@sha256:85610f7347dbd3ec3116b446594abe608f2493c402bbf66c326381d48f884ca8
         - name: toastinfo
           image:
-            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612012321-19-bookworm@sha256:738c91debafe1be14c9ee94da219de4ceaa8dea67552aa2af856ff9f987cfc9e
+            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612020607-19-bookworm@sha256:33f619e73a405cedbc7245949ac1f5d2540a39d542abee1b0afc03a76e9d388d
         - name: unit
           image:
-            reference: ghcr.io/cnpg-extensions/unit:7.10-202611241624-19-bookworm@sha256:176835e67c0d946c27e8d9b6d08e6ff6b05b00d5350662a8b1244e034d67e24f
+            reference: ghcr.io/cnpg-extensions/unit:7.10-202612020648-19-bookworm@sha256:de5ea04c718c327c9c49ada7879aa4f77a3793355616078c720142477006a782
         - name: wal2json
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-19-bookworm@sha256:cf2ee80f85f2e458fcf6d95c4efc2ce5a28ec3b5cfa4b1479567edda7763292d
