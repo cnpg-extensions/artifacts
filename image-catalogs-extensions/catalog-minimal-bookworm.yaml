@@ -184,7 +184,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-18-bookworm@sha256:0ac43c797272866ad2c56c48cda64e5c7cff7426741b0be9b9d416123d03e703
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612020157-18-bookworm@sha256:442c87d6be24da067e9a138541a93d71afb310446202591e45afee71d0b1e59c
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612022154-18-bookworm@sha256:26538161b8879d7662fd5909aa4d3c5097a652242a357956a59aa85a90fcc864
         - name: pg-track-settings
           image:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-18-bookworm@sha256:b5966d1a1b27330784ca6371fecdad3518054fe7ec4641774e5dcc1442dda9e9
@@ -265,7 +265,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-18-bookworm@sha256:428dc8c1d237df8bb3d860ef5c8e3a074098561eab8574e24ec874f6f9f6620b
         - name: plprofiler
           image:
-            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202611130704-18-bookworm@sha256:e373e7095f34406b4e6b763880b6fafc150958fcbc2d31e2c776e1bcf754f3a7
+            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022153-18-bookworm@sha256:2b574a59b7f9767f4ac30eafac3ae8f102d76173d7da8f30e6793934adda5e91
         - name: plproxy
           image:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-18-bookworm@sha256:bb6f4c1e15e5d5e076842d116c5ea0ea75f24aedfa8517d41bf38f168e97eff9
@@ -284,7 +284,7 @@ spec:
               value: ${image_root}/share/tcl8.6
         - name: pointcloud
           image:
-            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202611220730-18-bookworm@sha256:eeca1e9b7ab90b2b14e2f2b2b4111a3382ae2f05ed5489478b8debdf76ffae98
+            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022151-18-bookworm@sha256:635294cb401c185e8e72191dead2a0b71b4d22262400074dcf03446e497aa72e
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202611301201-18-bookworm@sha256:ffd58f2eb3a5ce882a2dbc5ca09b287ab5bbc21d6f30d8059c59e206e604070d

@@ -194,7 +194,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-18-trixie@sha256:f25f72c21bbcb60e71f3220b79e7e4dba9bb28740b0e20a26898b3f86f0c2105
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612020157-18-trixie@sha256:63cb46b7102661604caa2bf7f253923a94bd86a72bf8608ef9c52bf54668fd9a
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612022154-18-trixie@sha256:5ebdf46b5948163c3ab6f6abd4f38b1d701b9329104b7ba76ebf6d98399a2ec2
         - name: pg-track-settings
           image:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-18-trixie@sha256:28c42fd8e2986d807244aba47380b492f71c102142ff62f921a4339dcd12c30b
@@ -275,7 +275,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-18-trixie@sha256:1e6114286d1e7d85358d43eb1e3c7200a14b1b8bceba0294ca1e5aaac0f8155a
         - name: plprofiler
           image:
-            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202611130704-18-trixie@sha256:286f1341d0139336088428ad42ada312b58380b6d35c23ab1aaba5eb1fe53d20
+            reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022153-18-trixie@sha256:973a070bd22152ca979b6fd7ea99073877f077a42f80eaf564166a4dc79e109a
         - name: plproxy
           image:
             reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-18-trixie@sha256:737cc38dcdc4fae9bacaefe239d28b001ee4638ae492ed5ddfb34daee01d8766
@@ -294,7 +294,7 @@ spec:
               value: ${image_root}/share/tcl8.6
         - name: pointcloud
           image:
-            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202611220730-18-trixie@sha256:4ba62cd791c11346efcb51638bdc279709c5f0559b6325725156897854a8cd70
+            reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022151-18-trixie@sha256:87d3d55c1ee68c153ce23059e9dd625ba31f7d08b5c791816bda14c2270da7ed
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202611301201-18-trixie@sha256:16a9e7e4ba473a9bffd388617b8eb082860c8292c280256288bfd30ab739dac0
@@ -500,7 +500,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-19-trixie@sha256:6667eb9c0e771583cf321662238fab6fd05b7dbe8ead319c5745a73d43269874
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612020157-19-trixie@sha256:6afe63df763bad3c3ecd586a3759ea66c84a9fdf217bcdcbe7fa0f34f2eedbdd
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612022154-19-trixie@sha256:72a6b3c9eff0e932dc6524ad9800e7d58e22a4945998ef55e93d049410b2be17
         - name: pg-track-settings
           image:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-19-trixie@sha256:ab0c938615dc4e044e8337ef4b93304268ce569750d6c38008ea6c51386b3845
