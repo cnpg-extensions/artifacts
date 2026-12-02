@@ -154,7 +154,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-rage-terminator:0.1.7-202611271214-18-trixie@sha256:75aadff524d8c971fa8517955ab4346751d3928c3b0f06dc576fd7896bbaa40c
         - name: pg-repack
           image:
-            reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202612011727-18-trixie@sha256:466caaa192777e6636eaa25d33f65bb58e64cc189359aa2f93a3d0f3e74fc26a
+            reference: ghcr.io/cnpg-extensions/pg-repack:1.5.3-202612020328-18-trixie@sha256:d5be10980818b8aec6698f5b6eef661c740fa2e4210fc222b90db53ac20177ad
         - name: pg-rewrite
           image:
             reference: ghcr.io/cnpg-extensions/pg-rewrite:2.2-202612020156-18-trixie@sha256:d958c4a563e7704667f960ec12102b31506d9c417cb4c60c2a19f6ee29637705
@@ -203,7 +203,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-18-trixie@sha256:903be2f5fb6bec76336d630b3e5b94f7eee10db90da2bf86f130f23216bbfc70
         - name: pg-wait-sampling
           image:
-            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611300503-18-trixie@sha256:501b7e9343ff6270e48cac62157a1779e6207b2554587accbbe39fe086dbfb37
+            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202612020326-18-trixie@sha256:9021f34b9ee6298cb5fc38cd125434251bd7e5db1ff22084664f6e4aeb170062
         - name: pgaudit
           image:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202611301201-18-trixie@sha256:ea7224c45d79d1261c99dddb556fed19e2bcd095e33a3fea95c3defa0df91517
@@ -278,7 +278,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202611130704-18-trixie@sha256:286f1341d0139336088428ad42ada312b58380b6d35c23ab1aaba5eb1fe53d20
         - name: plproxy
           image:
-            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-18-trixie@sha256:3e2725daf0c028a8ff4ec17de820518aed6a6356a6d03688c9fff5ae07130199
+            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-18-trixie@sha256:737cc38dcdc4fae9bacaefe239d28b001ee4638ae492ed5ddfb34daee01d8766
         - name: plsh
           image:
             reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011719-18-trixie@sha256:c182e4b81b95ba43fde89b652a4449b7d25e56fde030e3879c25e7752edc1cc4
@@ -310,7 +310,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-18-trixie@sha256:aafc7feecd939b4aff92dba54cfd5306199a545eff60b9ddf5dc7804aa9cc051
         - name: powa
           image:
-            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612011250-18-trixie@sha256:f030fe13a39d0a211f76a445f091f7203b74c4ae20b89f2e95dbcbc5ff5bc8a7
+            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-18-trixie@sha256:5901b3ae805a6c8091c8a621f2e9eb227645e87f33e5df2587d6fe67f942df6e
         - name: prefix
           image:
             reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612011618-18-trixie@sha256:f3ae990dfa91c6140e852619ee88486bff56525d8d21d246c1408b0312a0785e
@@ -322,10 +322,10 @@ spec:
             reference: ghcr.io/cnpg-extensions/prioritize:1.0.4-202611100020-18-trixie@sha256:c26cb14337d9fed56019a5eecd720e68813ecb6a4427240fcd916f8e5aa966a1
         - name: q3c
           image:
-            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-18-trixie@sha256:32fb4a34fc03183ca54e4650aa4ed3c1e0f33553cb1266cbbbe1692266be6196
+            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612020328-18-trixie@sha256:e5f548151ee44259f3d1587dcc4ffdeacce121b894163d14a1de3e271dc95d5e
         - name: rational
           image:
-            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612011640-18-trixie@sha256:3be0e8d00f2622d4d80238fa22738a42a093ed7908c47e2af43e002cdf68e3ed
+            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612020328-18-trixie@sha256:8f64c1829d47f246ce70a9e88fa482870cf3dfc86533633da8e4a6b86eb10b93
         - name: rdkit
           image:
             reference: ghcr.io/cnpg-extensions/rdkit:202503.1-202611100021-18-trixie@sha256:d6a45d15f7de5736fbcd6a30cf8f868e8c565052f22044e03734b13f38ee34ea
@@ -339,7 +339,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/rum:1.3.15-202611130708-18-trixie@sha256:824136a3d05767761fd0d53db1bce30921628b10d65f69b1850a1e097476abe4
         - name: semver
           image:
-            reference: ghcr.io/cnpg-extensions/semver:0.43.0-202612012100-18-trixie@sha256:99b60a09b7335df93949810c744f0ba859a4f2b923f36c0c60b8a767addcb9d9
+            reference: ghcr.io/cnpg-extensions/semver:0.43.0-202612020328-18-trixie@sha256:b3eb7d7a97e368746a8646172c3d438c2cfd4e62d7d7c38abc6337434576792f
         - name: set-user
           image:
             reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-18-trixie@sha256:3c8b2c0010058cdac5cf9462041e2bf350a602ab7582ac346bc6943ca6b85bfe
@@ -509,7 +509,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-uuidv7:1.7.0-202611300505-19-trixie@sha256:35766cc04aee6c5e64ceef345a880c383f39cfadb2b18f3527ab2f96c1c225d7
         - name: pg-wait-sampling
           image:
-            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202611300503-19-trixie@sha256:74b2a60370a1ddd2f71b9255621b0d32e721365fe9a1999f6ad6acdb28de4fe0
+            reference: ghcr.io/cnpg-extensions/pg-wait-sampling:1.1.11-202612020326-19-trixie@sha256:dc8513b231f10e01762c6f23b51345d99540726f7deab063c0ce5faeffa9f3cc
         - name: pgaudit
           image:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202611301201-19-trixie@sha256:2c02b09c565cfd36018a8dbcbd088833775f2d0500be8b85f216013d0928b969
@@ -567,7 +567,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.10.16-202611241626-19-trixie@sha256:da4a09f08382ed9d693b77f1d723242f57f334af55b861265ecb6324a8bc73c2
         - name: plproxy
           image:
-            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612010323-19-trixie@sha256:ca8e66a7e25d8d8b42a809d95d30b3b2bc9c17305a3a80d4cb4ed6b82ad3b90b
+            reference: ghcr.io/cnpg-extensions/plproxy:2.12.0-202612020328-19-trixie@sha256:3638902ce959d878dfa51784cac0d14d50d1670ccdedeabf7cd9fceaa73709e2
         - name: plsh
           image:
             reference: ghcr.io/cnpg-extensions/plsh:1.20220917-202612011719-19-trixie@sha256:d1940720c738fc39811c917eb15f68e0c5dcd44eef52154fb03cd45d61612ca0
@@ -596,7 +596,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-19-trixie@sha256:423640ab8b408b2f6876402821f6ed21cecd97088d646a1bc031b812ea9c005e
         - name: powa
           image:
-            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612011250-19-trixie@sha256:aae03cf5f0e23f625795f9d4976f86d95608bd50b79ebea514413f3c4bfca201
+            reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-19-trixie@sha256:50b77ce88c3ae19e9fba797ea4d80e88ae15a2ab7d466ebf3922bcbe5ba595d3
         - name: prefix
           image:
             reference: ghcr.io/cnpg-extensions/prefix:1.2.11-202612011618-19-trixie@sha256:2a7f477cbab1b19ff2d429bab58de3d3f51212dd150fda3cd2e01d7029360381
@@ -605,16 +605,16 @@ spec:
             reference: ghcr.io/cnpg-extensions/preprepare:0.9-202611241824-19-trixie@sha256:4c1f8f09a9d7ec044f85114bb535b8c9bc6d695c5eddef01c64e9909fa710923
         - name: q3c
           image:
-            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612011548-19-trixie@sha256:eecbd42c57471f3ac53ef895fc49552a7e4242c2015442be53607807329efdbf
+            reference: ghcr.io/cnpg-extensions/q3c:2.0.6-202612020328-19-trixie@sha256:e283f4088d84979f988d168c9b47f9974addc3ba867c1ad4a549a7f61eebcf72
         - name: rational
           image:
-            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612011640-19-trixie@sha256:c096cb754ca3c8bc0c17fb992d55e7284cb4a863d7cc5c76f88691c67d80c740
+            reference: ghcr.io/cnpg-extensions/rational:0.0.3-202612020328-19-trixie@sha256:df1cd37ec278d7de0d8d52b6064cb0ac183faa96aef04ffacbdb0c3199bc97e1
         - name: roaringbitmap
           image:
             reference: ghcr.io/cnpg-extensions/roaringbitmap:1.3.0-202611242101-19-trixie@sha256:8673dd08f6d3b046b9504cdc1daad401d7f88d6d711b2b03c5aec7ceb68a7320
         - name: semver
           image:
-            reference: ghcr.io/cnpg-extensions/semver:0.43.0-202611241557-19-trixie@sha256:5f279396b6f883da236a75e586e1eb6a0c8109340e12e0beee57b0dbcb5cec46
+            reference: ghcr.io/cnpg-extensions/semver:0.43.0-202612020328-19-trixie@sha256:b1af4b63f3cc68f5894670c7b68b5314cc1f227e8146ef0a6a31458dc40adc3c
         - name: set-user
           image:
             reference: ghcr.io/cnpg-extensions/set-user:4.3.0-202612012041-19-trixie@sha256:9afd64ce6da25d42f0a9204cb4041d07fcb4028fffb466ddb3dcf782d043f33b
