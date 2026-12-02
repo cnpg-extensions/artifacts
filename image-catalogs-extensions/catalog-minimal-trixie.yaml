@@ -368,7 +368,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612020607-18-trixie@sha256:239751f63dafe6f1b0ad3f2bdd9f7a73c324fe801764df85a13aa061539ae292
         - name: unit
           image:
-            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020648-18-trixie@sha256:f5c6b66e0178d5a04de16c4f359ff0f1ae2b9643b51e86af7323c1f814cceb42
+            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020721-18-trixie@sha256:578c919a57142255893a28fd68bca8df99f24ca93eee0fc6d9f27f25d0ca2a41
         - name: wal2json
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-18-trixie@sha256:733b4ba574440fb0f97d4facae47f6136a7e49ee56621f6db317157a0936c0e2
@@ -635,7 +635,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612020607-19-trixie@sha256:6034cbd0b55e2da9ec4f7bfe93d75411b35373896bc1702f266145442a10932e
         - name: unit
           image:
-            reference: ghcr.io/cnpg-extensions/unit:7.10-202612020648-19-trixie@sha256:c97f4be4784571b4ce4d7960594b732d70e3c2dc60638f77f8fa924924a1e48f
+            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020721-19-trixie@sha256:3d97f85bc5d97c999912f4b90023cacdfe5d3e4e7560557b9e2f6e9815b697b3
         - name: wal2json
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-19-trixie@sha256:b60aeb464016430a6c38e8d94ac485e009cf8d6b11a2ae6683696376169ccee7

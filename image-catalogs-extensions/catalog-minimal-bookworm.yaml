@@ -353,7 +353,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612020607-18-bookworm@sha256:f1a8366b9e835ca4f9bf0097132c75be780049c7ccdc70ad32cbf900876f4a57
         - name: unit
           image:
-            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020648-18-bookworm@sha256:625063519c2011b19e29af87cc5291203059c74b11cfc67fbbb92e24ee8ccfba
+            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020721-18-bookworm@sha256:0f14de2de28d2261d484314068a6e1b83588c0e4b425e0aa818c33a8af649f1c
         - name: wal2json
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-18-bookworm@sha256:98ff04956c98aabbd2ef28c4bd2500d6ea735bb9e2487402002089cf06025e99
@@ -615,7 +615,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612020607-19-bookworm@sha256:33f619e73a405cedbc7245949ac1f5d2540a39d542abee1b0afc03a76e9d388d
         - name: unit
           image:
-            reference: ghcr.io/cnpg-extensions/unit:7.10-202612020648-19-bookworm@sha256:de5ea04c718c327c9c49ada7879aa4f77a3793355616078c720142477006a782
+            reference: ghcr.io/cnpg-extensions/unit:7.11-202612020721-19-bookworm@sha256:e99cc18ce9b91da7e913f49fa9b79f5769b1d626e93853cad44c50ffb7a2868a
         - name: wal2json
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-19-bookworm@sha256:cf2ee80f85f2e458fcf6d95c4efc2ce5a28ec3b5cfa4b1479567edda7763292d
