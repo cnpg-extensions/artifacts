@@ -184,7 +184,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-18-bookworm@sha256:0ac43c797272866ad2c56c48cda64e5c7cff7426741b0be9b9d416123d03e703
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612022154-18-bookworm@sha256:26538161b8879d7662fd5909aa4d3c5097a652242a357956a59aa85a90fcc864
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612022156-18-bookworm@sha256:05d7e10471f9033941ad575d2106030d2d2e79b45317fa70ed05418f706c0c4f
         - name: pg-track-settings
           image:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-18-bookworm@sha256:b5966d1a1b27330784ca6371fecdad3518054fe7ec4641774e5dcc1442dda9e9
@@ -480,7 +480,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-statviz:1.2.1-202612020608-19-bookworm@sha256:39d28e49f297d70943f0d77188a9aa4a1b542424994568a4e1e9547e1dc775f6
         - name: pg-textsearch
           image:
-            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612020157-19-bookworm@sha256:99f10803fe6b3515132b63d31ae13df3ed53ba688e5bb01df27f471f4c461d31
+            reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.0-202612022156-19-bookworm@sha256:c36f390a8f6e56227d316a2fb0e7e3cc5e4a38d4fb231c1759f0f6833f94751d
         - name: pg-track-settings
           image:
             reference: ghcr.io/cnpg-extensions/pg-track-settings:2.1.2-202612020156-19-bookworm@sha256:5bce0a4809d4875f879fa598eaaca1d10adf7255c507cecb5bfe5e2809ce4b54
