@@ -74,7 +74,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/ip4r:2.4.3-202611281742-18-trixie@sha256:cfba8481091b2a664e10a12f0536e79937da2196dcc0f5c7b99cbb7c799a5f51
         - name: jsquery
           image:
-            reference: ghcr.io/cnpg-extensions/jsquery:1.2-202611131653-18-trixie@sha256:4abc73c8ad509b77a05cd1f7f7853f7f3ac121408bbdc8d5d0473177e2f48c03
+            reference: ghcr.io/cnpg-extensions/jsquery:1.2-202612012322-18-trixie@sha256:fee50d973e7af48613e363a9fab9825aadbcf125e8b40bfb02f5632118477d5e
         - name: mimeo
           image:
             reference: ghcr.io/cnpg-extensions/mimeo:1.5.1-202611290157-18-trixie@sha256:4f81205409111d34f3844bc92d7afb478c6d0516b477ba8e5d3a184a4740dae9
@@ -182,7 +182,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611291645-18-trixie@sha256:eb1a38f1c18cb57dfafc0747636e50241d33bc93eefd2ef5d5c1f8cbd0f6686d
         - name: pg-stat-log
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-18-trixie@sha256:e0c9864041ab7b4155806a2c55625bd169bbc4a75e07c25353b1214a3d41e684
+            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202612012322-18-trixie@sha256:c533e6736f95a4bcb4cc3f46af756cd666c1033b5e3e312fc06c3291412bf205
         - name: pg-stat-plans
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611292048-18-trixie@sha256:c86d1c5f6b652e76c24e4d013c4c00ba9d118139f305dc71c7daad1857aec2bd
@@ -261,7 +261,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-18-trixie@sha256:839782c9574f3a4a637beefeb8a02ae15e2ca5172e28e22ebeed156b3217f3fa
         - name: pldebugger
           image:
-            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.10-202611131653-18-trixie@sha256:3c37f02fecbba0b6b66ff268c53c4546afee0a5416ae87c15196a4a95e08871e
+            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.10-202612020006-18-trixie@sha256:848c242cbddae6f47113b0d9870afa210cd44ed9bc614366178873b84b639b62
         - name: pljs
           image:
             reference: ghcr.io/cnpg-extensions/pljs:1.0.5-202611130700-18-trixie@sha256:126fc9c1f70cdbea2b0e1c925b2816c88adbc9776deae9357f832a601c7e57fc
@@ -348,7 +348,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-18-trixie@sha256:6bd7a17c8b95ad2b806bcac8b12e9ec9202b58202af85b58b0b2cdd4ced11e7c
         - name: table-log
           image:
-            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-18-trixie@sha256:98f79bbdd1ef73a309c0f10655414b6cd4a23bb697e2abb8ee5f1e5d3719d4de
+            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202612012321-18-trixie@sha256:8a5486202e3ac8159267b6e3141cefd9ef842b0789ff305ed7ae687902265661
         - name: tdigest
           image:
             reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-18-trixie@sha256:5574cf8b2482c8afa02f30c29205ba1843139fb039a275678c4d12771bd8eedb
@@ -365,7 +365,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012132-18-trixie@sha256:d4a65d4f0b2497caa13827aabe4fa43cb4938d756f2354a6750d56144c0a3cb4
         - name: toastinfo
           image:
-            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202611241824-18-trixie@sha256:f618e54af8db3ce631e0952c735423ef9aa37fd6fc3ee4a6ef7991e8facbb294
+            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612012321-18-trixie@sha256:a941b3eccece253494ced091044284a6ac58322b0137a07292d71cf692f37e9c
         - name: unit
           image:
             reference: ghcr.io/cnpg-extensions/unit:7.10-202611241624-18-trixie@sha256:a083624f8da124f40e137df6b597523f3dcdca195038585528cfb043143febc4
@@ -488,7 +488,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-kcache:2.3.2-202611291645-19-trixie@sha256:e3c1bdfeff1a23f2dc959e52ff87c209b6daf90363f16473740603bebf4a59d6
         - name: pg-stat-log
           image:
-            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202611241630-19-trixie@sha256:175992485d46bafa57ad7a30d2ada6323cf950a9af3ace77cb2a4522ae4444dc
+            reference: ghcr.io/cnpg-extensions/pg-stat-log:0.3-202612012322-19-trixie@sha256:bdd37db03567628b9da3e13f71b626658956be215213752a23c0d96c6c81ad68
         - name: pg-stat-plans
           image:
             reference: ghcr.io/cnpg-extensions/pg-stat-plans:2.1.1-202611292048-19-trixie@sha256:06c9da7ae989157f660cc51f6ffab62a438177949c434ce61945d383702058f0
@@ -559,6 +559,9 @@ spec:
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-19-trixie@sha256:40e695f557128fa9403f78c6706d9ddaaa95255fcfa41f3e45ba22239d722bbd
+        - name: pldebugger
+          image:
+            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612020006-19-trixie@sha256:bcbe4f7ca9decbbf0da75367b28bd772070977e57db1fe09b889dad74c9d750f
         - name: plpgsql-check
           image:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.10.16-202611241626-19-trixie@sha256:da4a09f08382ed9d693b77f1d723242f57f334af55b861265ecb6324a8bc73c2
@@ -620,7 +623,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/show-plans:2.1.8-202612012042-19-trixie@sha256:7a43ca49f52d0e7dcfb7f0703d8780be8360eb5c39d2c5ac9367ee429031990d
         - name: table-log
           image:
-            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202611241628-19-trixie@sha256:62d1631c2b275bdddaf25b47db35d079dcb8cbbec1c52f6a9a708917449d38dc
+            reference: ghcr.io/cnpg-extensions/table-log:0.6.4-202612012321-19-trixie@sha256:7c6c5b9ebdea147da5c88d23894d69dfdab9ca3a28eb156cb27b7199324e1155
         - name: tdigest
           image:
             reference: ghcr.io/cnpg-extensions/tdigest:1.4.7-202612012042-19-trixie@sha256:02342f20e194b0afea70de1426d98ad52416df4cda9de8e4656964b4b31f133c
@@ -629,7 +632,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/timestamp9:1.4.0-202612012132-19-trixie@sha256:951e00ddf47e4e3bf2f492ce67bd6590becbd83a0c511aad512145072f37073c
         - name: toastinfo
           image:
-            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202611241824-19-trixie@sha256:81ca0d498a7221944981bf9612b9fca8ee150093621703b2234b5c82da0e80d1
+            reference: ghcr.io/cnpg-extensions/toastinfo:1.7-202612012321-19-trixie@sha256:a732743ab8f0173c14cd87ff6e3220f96dfba5936125575829458058475ae329
         - name: unit
           image:
             reference: ghcr.io/cnpg-extensions/unit:7.10-202611241624-19-trixie@sha256:a9b033ad122c7c589834391a5a6a9956d09dd445e5c3d5ffdde0bab4ca2eea2a
