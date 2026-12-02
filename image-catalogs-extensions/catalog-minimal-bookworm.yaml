@@ -251,7 +251,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-18-bookworm@sha256:2390b2240537b434c0a9b48aa5fb82b4b032ea884ebb8d2cd4b82a4747a0a981
         - name: pldebugger
           image:
-            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612020706-18-bookworm@sha256:f5d290d538b0fe768a27de8efba5f063c9e56e62ec1f1846d9d7036aaeb88582
+            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-18-bookworm@sha256:7af16319b789d8dafacc3bd8edf1b2a68c0ec077fd72395e35dc75d17698a609
         - name: pljs
           image:
             reference: ghcr.io/cnpg-extensions/pljs:1.0.5-202611130700-18-bookworm@sha256:163236dfa1d679507e23756f3e23ed25a2ac30d0d2dcb3ff713f66e3ecfe3981
@@ -541,7 +541,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202611301201-19-bookworm@sha256:0fedb0e64df0cb54ad3eec146b97aba0889fbc8ac7faf722f3b74102ef9afc8a
         - name: pldebugger
           image:
-            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612020706-19-bookworm@sha256:14e660da3d527ca0a2dd8f5af0136d55e843a54133d403cf1441eac8872673f6
+            reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-19-bookworm@sha256:93efbda8943d14cf90468b6ed1295e77998aafcf5354ac9a6bc5e0f8fd27f985
         - name: plpgsql-check
           image:
             reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-19-bookworm@sha256:21660ed906c9458f119a5e239bfc051499eda4eeb7382d78e1deae56ddb8c802
