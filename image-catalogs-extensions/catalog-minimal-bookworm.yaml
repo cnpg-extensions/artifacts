@@ -257,7 +257,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pljs:1.0.5-202611130700-18-bookworm@sha256:163236dfa1d679507e23756f3e23ed25a2ac30d0d2dcb3ff713f66e3ecfe3981
         - name: pllua
           image:
-            reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202611131643-18-bookworm@sha256:effdd5ffb63abd68278ca1924bc37bc52940adfe70bcc2de5cc9c16ca7e16076
+            reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022142-18-bookworm@sha256:adc2bc32b6c7ef63249c1a60f152dd3fc967ebcb42859032b3436b648f99574f
           ld_library_path:
             - system
         - name: plpgsql-check
