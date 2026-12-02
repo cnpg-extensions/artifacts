@@ -209,33 +209,33 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202611301201-18-trixie@sha256:ea7224c45d79d1261c99dddb556fed19e2bcd095e33a3fea95c3defa0df91517
         - name: pgextwlist
           image:
-            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611300656-18-trixie@sha256:934cd2d858804d2e9374afa4e370e5dbfc94e40ba44d0f2dcdc80a82d5547fca
+            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202612020242-18-trixie@sha256:b08d812835b08cf09c6933e08dfcf5c671541300d7c56ed6ed8694c26974cbd7
         - name: pgfaceting
           image:
-            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-18-trixie@sha256:02167875b63e62e522b267c11405cb9b8b4bb28cdcd2105a5b54a67ad839378f
+            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202612020241-18-trixie@sha256:c3bdb0790b6b473ccad70056f81419ce689905c949e3fd59880d75ebe3d26882
         - name: pgfincore
           image:
-            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611300904-18-trixie@sha256:f496eff9a57dbae4107935bc59f508efcc54892fb163851610d426dc1b787fbb
+            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202612020242-18-trixie@sha256:43ee8cd412c2be1ac00ace742f2d5c08f7d10f42b9068b0a1da9280031d25a14
         - name: pglinter
           image:
             reference: ghcr.io/cnpg-extensions/pglinter:2.0.0-202611160102-18-trixie@sha256:0719c518f322032220fef35d8c3462dfc04ccb9085b3e4300603b6638ec70159
         - name: pglogical
           image:
-            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611302338-18-trixie@sha256:1b61a5528e5952b1e209296e43cc559be4e98309b205df049c3be8d284a2e9cf
+            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202612020242-18-trixie@sha256:f2aed6327c304770cfd0f5a5b15e5f6e591df2e649761f64ff7e7734532d126c
         - name: pgmemcache
           image:
-            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-18-trixie@sha256:6ec38d6e39fc7da9900cf51c469eb95a43139c5af53edad35d763cc773a8739e
+            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202612020242-18-trixie@sha256:1dec94c8e418acd1080686182c0574cb6af164c00ae3b2c36544a406a134f0d2
           ld_library_path:
             - system
         - name: pgmp
           image:
-            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-18-trixie@sha256:1e217c7ac6ac683eea357a360bfd4f1cfd07c51c6077d7ee5ddbbe38810cbecc
+            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202612020242-18-trixie@sha256:b1c30f1cc04d125160ae2191dbf313db01b6ff2755efef9bca8a999fcda77db6
         - name: pgnodemx
           image:
             reference: ghcr.io/cnpg-extensions/pgnodemx:2.0.1-202611220730-18-trixie@sha256:a265c1f0107e6117ee12263515a27c6fe8e42cf92bfcd7c825bca6e67db5e947
         - name: pgpcre
           image:
-            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611301530-18-trixie@sha256:1dc78e36c30215b514f982864aee3fad44eb8e6ec4314f862cfe4ba1f1987276
+            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202612020242-18-trixie@sha256:9ac3fc4e2d0a98ebafa3d86fa96a645fbc1b22301a0170a9b39302fba398923b
         - name: pgq
           image:
             reference: ghcr.io/cnpg-extensions/pgq:3.5.2-202611301503-18-trixie@sha256:aa2f407b79ccbc17b0907ac45352e428becebb52bd993d438a0f04f1024f8eaf
@@ -244,7 +244,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202611301201-18-trixie@sha256:311c6583556c9182ab293dd7bd1035f0da78e45424458e4a4334d5723cd1aa0f
         - name: pgsentinel
           image:
-            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202611301541-18-trixie@sha256:3bfce0b7276ca292c174acf2af0ef9abfdb329434e40cbbfca53034f22e93f56
+            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202612020242-18-trixie@sha256:e2f644842fb81a58f85d07093b493c5f432c6d8b9c13dc99073a2a33985fe015
         - name: pgsphere
           image:
             reference: ghcr.io/cnpg-extensions/pgsphere:1.5.2-202611301543-18-trixie@sha256:1e4cf9928b2c4a0339ce02cc02a9bd69177a8882ff824e18d0b8b0b0f07e4757
@@ -252,7 +252,7 @@ spec:
             - system
         - name: pgtap
           image:
-            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-18-trixie@sha256:cc73ff2149aeab300a2605c6daff31aa8f6116e475e7b5d0a1dee4ceb9d65531
+            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612020242-18-trixie@sha256:c432c36e9bf9cf6ee8c8dca43e4b209d5e6ec2fca051d8c09e220e0949a77e0c
         - name: pgtt
           image:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612011520-18-trixie@sha256:f03a997fb6c3923f68e7ab42d315545f73da0e071c9ed4904b90b857401f7ba2
@@ -515,27 +515,27 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202611301201-19-trixie@sha256:2c02b09c565cfd36018a8dbcbd088833775f2d0500be8b85f216013d0928b969
         - name: pgextwlist
           image:
-            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202611300656-19-trixie@sha256:eb8b718938f27d0d7c82334403a083c99b95f1165486fa7c74f45e62e358e03f
+            reference: ghcr.io/cnpg-extensions/pgextwlist:1.20-202612020242-19-trixie@sha256:69d2be7bf7af28b4407074323cd9cb6e2a2a6bdd7378433ea21570b3a79ab913
         - name: pgfaceting
           image:
-            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202611300658-19-trixie@sha256:d01f9875869583445ff027389e7f1bc18705729bbecd879d89e37f564a6531d1
+            reference: ghcr.io/cnpg-extensions/pgfaceting:0.2.0-202612020241-19-trixie@sha256:c9e942e740ff2b00ce22ad41366e34429b0a6e787fbd75039465348d65af4039
         - name: pgfincore
           image:
-            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202611300904-19-trixie@sha256:fe5e943439d8faedd24623d038c34f96daf3f53948b32672d53b49a238233eb0
+            reference: ghcr.io/cnpg-extensions/pgfincore:1.4.0-202612020242-19-trixie@sha256:20a241964061d2bac3892e05c53b7e533914e53dd688db4b973d87d235880ff0
         - name: pglogical
           image:
-            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202611302338-19-trixie@sha256:7a30a6485794e2808da5f4ab66f23763c38125e0403930e45336d28771ef0762
+            reference: ghcr.io/cnpg-extensions/pglogical:2.4.8-202612020242-19-trixie@sha256:acf0df09c0aaf22216dd254c2cb073c17684fce46f327411f660fe12150686d6
         - name: pgmemcache
           image:
-            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202611301332-19-trixie@sha256:38b8d1ce867e3ca2664c7ab0171af8d9118254ee5c6be9349fdf31642309911b
+            reference: ghcr.io/cnpg-extensions/pgmemcache:2.3.0-202612020242-19-trixie@sha256:a3d339df64e83da9eda2a7f8382ee951183202916bf32e4f380e834b983a173d
           ld_library_path:
             - system
         - name: pgmp
           image:
-            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202611301451-19-trixie@sha256:4747e1573a0c8058d5117385c0d97b971874dda26e64d113938ef1c723de4d9a
+            reference: ghcr.io/cnpg-extensions/pgmp:1.0.6-202612020242-19-trixie@sha256:83c2af49cdcf3ea635d9dceb624f06c126f4cc120e0b30a7815e9a6d3d91cd3a
         - name: pgpcre
           image:
-            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202611301530-19-trixie@sha256:aec98f32db44d28f410637409f83ba8ec3c3a6d51fc933ea6ac1f648f037a7bb
+            reference: ghcr.io/cnpg-extensions/pgpcre:0.20190509-202612020242-19-trixie@sha256:6f575781aff06ce38c8ff9808b86dc25c4155e575f2373aae5deddb1ab92efac
         - name: pgq
           image:
             reference: ghcr.io/cnpg-extensions/pgq:3.5.2-202611301503-19-trixie@sha256:8cf354d3cfe2959d9fdf342799c09ba7df8927fe998efaf26298ab6449112c5e
@@ -544,7 +544,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202611301201-19-trixie@sha256:01f84f90761d09b2b8eea79f6a680b9ea398008f1f70b265241b5d882f09bd77
         - name: pgsentinel
           image:
-            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202611301541-19-trixie@sha256:be8fea9bc2f93c4c36c2211be40b4f20c3c9532d29c3a49613169bb4ab09e218
+            reference: ghcr.io/cnpg-extensions/pgsentinel:1.5.2-202612020242-19-trixie@sha256:220149bbc6af1eb2077e069f410bdbdc24792612601a6e77b848a17a89bf5579
         - name: pgsphere
           image:
             reference: ghcr.io/cnpg-extensions/pgsphere:1.5.2-202611301543-19-trixie@sha256:61fbfd590fc4ce2a92b887deed47feda0ffedaa0b7127d96a8e5b953a4050e5b
@@ -552,7 +552,7 @@ spec:
             - system
         - name: pgtap
           image:
-            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612010009-19-trixie@sha256:a0d11c1c056faea9ca4bb2e971d1bcd81760d7a36c1a40b8cacb84a34f1794f2
+            reference: ghcr.io/cnpg-extensions/pgtap:1.3.4-202612020242-19-trixie@sha256:3d344a15b93d5ed7125bbd5beadb4ad6bbd0681dd957ae760243137a295aceff
         - name: pgtt
           image:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612011520-19-trixie@sha256:d11484098c5035bf59c554423330681d40c06397dfe811c1a1a4b9beefca8c0f
