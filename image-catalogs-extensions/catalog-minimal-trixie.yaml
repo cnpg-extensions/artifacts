@@ -307,7 +307,7 @@ spec:
               value: ${image_root}/share/proj
         - name: postgresql-anonymizer
           image:
-            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-18-trixie@sha256:aafc7feecd939b4aff92dba54cfd5306199a545eff60b9ddf5dc7804aa9cc051
+            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.4.0-202612050736-18-trixie@sha256:0bf8c2ebe4524624a8ca2c277ed54587e647c2c3966a52db7794aa4d831f4e9b
         - name: powa
           image:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-18-trixie@sha256:5901b3ae805a6c8091c8a621f2e9eb227645e87f33e5df2587d6fe67f942df6e
@@ -607,7 +607,7 @@ spec:
               value: ${image_root}/share/proj
         - name: postgresql-anonymizer
           image:
-            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-19-trixie@sha256:423640ab8b408b2f6876402821f6ed21cecd97088d646a1bc031b812ea9c005e
+            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.4.0-202612050736-19-trixie@sha256:d389342458f02e4484bcac5815d069c11569ff6976beff35c5f20a344a3fb6be
         - name: powa
           image:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-19-trixie@sha256:50b77ce88c3ae19e9fba797ea4d80e88ae15a2ab7d466ebf3922bcbe5ba595d3

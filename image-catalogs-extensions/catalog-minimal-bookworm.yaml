@@ -297,7 +297,7 @@ spec:
               value: ${image_root}/share/proj
         - name: postgresql-anonymizer
           image:
-            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-18-bookworm@sha256:5185c6b42961e3379c1daaee3fdb0502e1a9f09be4042b2d5cc70321e84e63f9
+            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.4.0-202612050736-18-bookworm@sha256:2be260d51333ee5946752ef9bff189a16008f5a6f99afcec501689bac109d9c7
         - name: powa
           image:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-18-bookworm@sha256:4ad9a1cc92b762282b69c328c87c63f5204bd4a8aaa835be25051191600b6620
@@ -587,7 +587,7 @@ spec:
               value: ${image_root}/share/proj
         - name: postgresql-anonymizer
           image:
-            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.3.2-202611241556-19-bookworm@sha256:3981b04cc15dc79324dbb593dfad50c209af5a61b0c36751d0052e795985eeb4
+            reference: ghcr.io/cnpg-extensions/postgresql-anonymizer:3.4.0-202612050736-19-bookworm@sha256:f96ae753eece005c3f9c04c4607fb25dde014c5d506275348dfa1d9d33a693f2
         - name: powa
           image:
             reference: ghcr.io/cnpg-extensions/powa:5.3.0-202612020328-19-bookworm@sha256:e08a82eea7765486f0c15b5a0c1c727e9df06f6535efd4b19ab4743ff3617bb8
