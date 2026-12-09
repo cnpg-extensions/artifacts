@@ -155,7 +155,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.0-202612082319-18-bookworm@sha256:cc69f7100c92c1e8338f471267884b924ad3df5dc4a0280446a4bf384d4b6679
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.0-202612091028-18-bookworm@sha256:07f7167aaab0498ea4ff7ce46da95f34eee1e5bf96f1012efd53078b31fd5009
           ld_library_path:
             - system
         - name: pg-session-jwt
@@ -461,6 +461,11 @@ spec:
         - name: pg-rrule
           image:
             reference: ghcr.io/cnpg-extensions/pg-rrule:0.3.0-202611241630-19-bookworm@sha256:e52555271b49140e2bf4ea99e7ea18f0c717e04384cea713dfe58d677a975803
+          ld_library_path:
+            - system
+        - name: pg-search
+          image:
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.0-202612091028-19-bookworm@sha256:9c7396eaa3b537d2989c2cfc0e9831b819142df87ff3aca80b21a1fd0d7497eb
           ld_library_path:
             - system
         - name: pg-squeeze
