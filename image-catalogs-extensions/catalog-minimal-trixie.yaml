@@ -272,7 +272,7 @@ spec:
             - system
         - name: plpgsql-check
           image:
-            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-18-trixie@sha256:1e6114286d1e7d85358d43eb1e3c7200a14b1b8bceba0294ca1e5aaac0f8155a
+            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.12.1-202612100652-18-trixie@sha256:87d868ca33bfb1622f95445ea61ce6ee372dee281cd40f4e5bcb87f39cad0811
         - name: plprofiler
           image:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022217-18-trixie@sha256:7a1905d00f6e029ffd29cf35333bc3a26849a1e4ba33217cbadc6f343b7963f0
@@ -583,7 +583,7 @@ spec:
             - system
         - name: plpgsql-check
           image:
-            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-19-trixie@sha256:155f726a6744c928d0e5e2846f6e289a03f602c7d0515e69ce1a03a30aa68b1a
+            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.12.1-202612100652-19-trixie@sha256:7d4af853793b6de7002e6a95c590a26e71477273a29065616a28f1249d931b38
         - name: plprofiler
           image:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022217-19-trixie@sha256:f33e125bdcb88b9d8ae700b8a665a795f19a052fb890efe62ecff0240c552030

@@ -262,7 +262,7 @@ spec:
             - system
         - name: plpgsql-check
           image:
-            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-18-bookworm@sha256:428dc8c1d237df8bb3d860ef5c8e3a074098561eab8574e24ec874f6f9f6620b
+            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.12.1-202612100652-18-bookworm@sha256:9556ed70fcc0572a7bdb0958ab67f6faeb0c37559c7ee18d01feee418b63f543
         - name: plprofiler
           image:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022217-18-bookworm@sha256:b9976d235829e55821948ebd9ae52f67c52505053edcbff4cacb9b3b194108c9
@@ -563,7 +563,7 @@ spec:
             - system
         - name: plpgsql-check
           image:
-            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.11.1-202612020648-19-bookworm@sha256:21660ed906c9458f119a5e239bfc051499eda4eeb7382d78e1deae56ddb8c802
+            reference: ghcr.io/cnpg-extensions/plpgsql-check:2.12.1-202612100652-19-bookworm@sha256:ed11b028df8dd6c3adc725adf45b290b9a309dd3db22962f4dcae981ec1e2874
         - name: plprofiler
           image:
             reference: ghcr.io/cnpg-extensions/plprofiler:4.2.5-202612022217-19-bookworm@sha256:6a5eea1024423f311b0ffcf677ee872ccef5a1477035e7163778bcaae9b19f75
