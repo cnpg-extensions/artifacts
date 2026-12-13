@@ -258,7 +258,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612020521-18-trixie@sha256:f71ffc46488971ada06f3ba870b6957f31dffd65f1b84b40fa3b5b0acb7857e9
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202612101312-18-trixie@sha256:15b5b18ae018529f6b68045affa6cbeb36bbda63079451a215e51b3ae85b64a7
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612120559-18-trixie@sha256:092fa9ef93058a1be8f7579fb95c07e05c36791a9ea236e5acf3fe7a91279fa6
         - name: pldebugger
           image:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-18-trixie@sha256:ec3459ee865f572691b42d930cf470743c8e813285046a6e74eef13da3ebb634
@@ -297,7 +297,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-18-trixie@sha256:63bd94a9ac2b99de2fd476750fb603e8a7ddeb3430899f4c55b013f1abc6d400
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612101312-18-trixie@sha256:0a1d6a851c749562dee11cb6c8afe0a71c7fcded5349c53cd6afdd00f1ec4a85
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612120600-18-trixie@sha256:7d3f9c61d186f44a0a10707ca3f6b40b6bd191537862feac2653d75aeb69c597
           ld_library_path:
             - system
           env:
@@ -569,7 +569,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612020521-19-trixie@sha256:3821c7fba2c64ee78cda0f67ac1e2ec22e16690c69f96857457a9aa6941e59dc
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202612101312-19-trixie@sha256:61b6535a3001d028d648edfd34707206b90f3e216d8754ffabc7b3b9d572e9fd
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612120559-19-trixie@sha256:9207c60be84f89d57ddd98c7315fe83cdb860929a6fb0e2433a14477f3418694
         - name: pldebugger
           image:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-19-trixie@sha256:b643b42238b6419a8895c8980940c4c1548370ce071655943c763ed96c29a7ee
@@ -608,7 +608,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-19-trixie@sha256:f8e87835e9ddf059cd1df5b92621ea036057cdcc5bca9b15887122d05d2cc3e0
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612101312-19-trixie@sha256:ac4050819f7361aff32a43bf070e6e30c3493eacbe821f963df477e773b277ac
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612120600-19-trixie@sha256:6a2b1f88791362f8255de5a935962e43dfd9a3850b57ed79d24e3dc53c1aac05
           ld_library_path:
             - system
           env:

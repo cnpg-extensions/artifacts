@@ -248,7 +248,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612020521-18-bookworm@sha256:b2043d3b57c02434ea9e819005fa3273e0102ad59469e324dda50fe307f1b147
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202612101312-18-bookworm@sha256:125f557b7d496a1402220e8ac47404676bc067868eb47b0f251d4c58be801e56
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612120559-18-bookworm@sha256:a2c6671fd0099d68a744ddc1c1974049cbd8ffb433dd3699a56c3c91a388acba
         - name: pldebugger
           image:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-18-bookworm@sha256:7af16319b789d8dafacc3bd8edf1b2a68c0ec077fd72395e35dc75d17698a609
@@ -287,7 +287,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-18-bookworm@sha256:20ae195edbfc898aaa1433232f68023420b55ac69a36037ea669efd091c1be25
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612101312-18-bookworm@sha256:dfe18ae2632026742d2ff78a2a9bc555f278bb6b5a5adfca5ceb6803b11312fb
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612120600-18-bookworm@sha256:01bcaaf01c52ef90983631f387568acf6f097277df22eb2e76f4dba6f8a1a325
           ld_library_path:
             - system
           env:
@@ -549,7 +549,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pgtt:4.6-202612020521-19-bookworm@sha256:f87dac6d2de20976bdf1ff4b26c745d0803a02aaa52f62363f7ef997d6cfe597
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202612101312-19-bookworm@sha256:21bdc12b53db8ce21dbe6f06672c12407821208064f6281367e0041776b184fb
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612120559-19-bookworm@sha256:e6c9b3183e7c958fb7c0ce4dffb0ab9b731f42a2025f9f6808dbb5aa650c0c77
         - name: pldebugger
           image:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-19-bookworm@sha256:93efbda8943d14cf90468b6ed1295e77998aafcf5354ac9a6bc5e0f8fd27f985
@@ -588,7 +588,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-19-bookworm@sha256:5ecbdc40e16311dc95a8764ea1414e9ee5c0989abbd194d7f834996d8a650087
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612101312-19-bookworm@sha256:894cb20e9638a0b820900dd0c12768b035eea7409646859d45ab667f1a91ea74
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612120600-19-bookworm@sha256:2eeaf93ef0861d9bf0cff7d2cf79dd1df2f0cf1a29ad84d8281f243b1f1915ef
           ld_library_path:
             - system
           env:
