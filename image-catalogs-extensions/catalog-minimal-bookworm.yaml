@@ -254,7 +254,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-18-bookworm@sha256:7af16319b789d8dafacc3bd8edf1b2a68c0ec077fd72395e35dc75d17698a609
         - name: pljs
           image:
-            reference: ghcr.io/cnpg-extensions/pljs:1.0.6-202612092219-18-bookworm@sha256:ada4c99401b25559d058284384de8d33e37256abf971c77c130cd0218ce5cb64
+            reference: ghcr.io/cnpg-extensions/pljs:1.0.7-202612130338-18-bookworm@sha256:f430bf8711da7aa239ab405fc48a095c60e51fba02fa9ff58e588a405ed237f1
         - name: pllua
           image:
             reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022218-18-bookworm@sha256:03dfa185b129f4beef2910af0a1f0b8af578a4c9be324c811f3c0c9aab6e9f31
@@ -555,7 +555,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-19-bookworm@sha256:93efbda8943d14cf90468b6ed1295e77998aafcf5354ac9a6bc5e0f8fd27f985
         - name: pljs
           image:
-            reference: ghcr.io/cnpg-extensions/pljs:1.0.6-202612092219-19-bookworm@sha256:d5d6ab91b6f2cc3ddeb0092afe1ecf0c69f2db36e0d809496e2802e01ab29560
+            reference: ghcr.io/cnpg-extensions/pljs:1.0.7-202612130338-19-bookworm@sha256:7909bb38e0f3f79002f4e3a23ec09cd6ac22083f8f9806ef4b5608172124381f
         - name: pllua
           image:
             reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022218-19-bookworm@sha256:fe6376a850184152c6a2a644f9880283f942760e18b0b92364fe37f2c6402a90

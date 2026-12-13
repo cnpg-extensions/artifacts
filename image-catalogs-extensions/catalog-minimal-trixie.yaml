@@ -264,7 +264,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-18-trixie@sha256:ec3459ee865f572691b42d930cf470743c8e813285046a6e74eef13da3ebb634
         - name: pljs
           image:
-            reference: ghcr.io/cnpg-extensions/pljs:1.0.6-202612092219-18-trixie@sha256:6b0f03f697e5c90018f3867e0ab5d10025b19a82c60e4fac9cb7789a9a3e7798
+            reference: ghcr.io/cnpg-extensions/pljs:1.0.7-202612130338-18-trixie@sha256:771637792802412056789b8f3335d289ad0a66370f882c568a6f39e9d512d493
         - name: pllua
           image:
             reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022218-18-trixie@sha256:cf938e3244877248a9ec8e25510f64c9950c8fb66b59a1f394889c964639f0f9
@@ -575,7 +575,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pldebugger:1-1.11-202612021836-19-trixie@sha256:b643b42238b6419a8895c8980940c4c1548370ce071655943c763ed96c29a7ee
         - name: pljs
           image:
-            reference: ghcr.io/cnpg-extensions/pljs:1.0.6-202612092219-19-trixie@sha256:b380242cd80b61b653243716193aa202a7d4a8f2d9c2dbec2e49132c63c563ad
+            reference: ghcr.io/cnpg-extensions/pljs:1.0.7-202612130338-19-trixie@sha256:c672e9a969d44dbb6f87dff1b42ae4394b92bbbba0436ea1c70d3a4f37419fd4
         - name: pllua
           image:
             reference: ghcr.io/cnpg-extensions/pllua:1-2.0.12-202612022218-19-trixie@sha256:44d3c3199b6df6c485764ca2ffc0b8d61d13256fce9802d78c013b1007610ea9
