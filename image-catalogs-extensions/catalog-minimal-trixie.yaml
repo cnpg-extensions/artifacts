@@ -173,7 +173,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-session-jwt:0.5.0-202611160102-18-trixie@sha256:6cc79fc6087f142106e314fef0cf00dda63a292f4c043da35ad7b6453e415dde
         - name: pg-similarity
           image:
-            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202611131700-18-trixie@sha256:047f0c6dd84fcd15cfa2c97dba1c7cfb7863277b3953c02235d1e8ed28984a31
+            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202612132211-18-trixie@sha256:98d714f04c52cd701873092c5bf1b431808e6ec7c5fd9b9304d4e34b3dd1f492
         - name: pg-squeeze
           image:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-18-trixie@sha256:fe5df1b6b2f7197506ae230a6632432511fe95f475b65cde27aa52ac28e5e900

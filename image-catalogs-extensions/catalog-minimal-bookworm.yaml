@@ -163,7 +163,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-session-jwt:0.5.0-202611160102-18-bookworm@sha256:7d8cd4446414892331898d8142df5c0fc1e699b9c3441f34a7d24a3bb4e29e4f
         - name: pg-similarity
           image:
-            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202611131700-18-bookworm@sha256:bc3cf5b9025a2035a713cab75204de1f4c9897f997c54f66680579342bfd7701
+            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202612132211-18-bookworm@sha256:bf614e1ddcd54881b1fc22e8db60d8cb0cbe70096932693388af37fa8fb27fc8
         - name: pg-squeeze
           image:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-18-bookworm@sha256:dbc825b20da842aaecc567ff43692334c463dc04e9213dd48ba98ed3bd8f4582
