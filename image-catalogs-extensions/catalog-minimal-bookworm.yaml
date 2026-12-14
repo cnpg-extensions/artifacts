@@ -163,7 +163,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-session-jwt:0.5.0-202611160102-18-bookworm@sha256:7d8cd4446414892331898d8142df5c0fc1e699b9c3441f34a7d24a3bb4e29e4f
         - name: pg-similarity
           image:
-            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202612132211-18-bookworm@sha256:bf614e1ddcd54881b1fc22e8db60d8cb0cbe70096932693388af37fa8fb27fc8
+            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202612140043-18-bookworm@sha256:6054c9c207520f82cd1fd86d48cb612d517734c0e2da073a93a178d4f5b28730
         - name: pg-squeeze
           image:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-18-bookworm@sha256:dbc825b20da842aaecc567ff43692334c463dc04e9213dd48ba98ed3bd8f4582
@@ -468,6 +468,9 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-search:0.28.0-202612091028-19-bookworm@sha256:9c7396eaa3b537d2989c2cfc0e9831b819142df87ff3aca80b21a1fd0d7497eb
           ld_library_path:
             - system
+        - name: pg-similarity
+          image:
+            reference: ghcr.io/cnpg-extensions/pg-similarity:1.0-202612140043-19-bookworm@sha256:adf45c4104d86cb675d3beac071217b0d93dbc0f1103467594a163c43637123e
         - name: pg-squeeze
           image:
             reference: ghcr.io/cnpg-extensions/pg-squeeze:1.9.6-202611250736-19-bookworm@sha256:fb7c7c5a3c56478ea25f9ea4f36e56f305dc80f7ef757637491ed483e1c59d0d
