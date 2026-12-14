@@ -109,7 +109,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202612012131-18-trixie@sha256:f6ffbe188847095678e2618d237f910cbb79bffc72145c662ebb03fb0584a5ec
         - name: pg-duckdb
           image:
-            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.2-202611241557-18-trixie@sha256:52917d76360c034efe93da5ee3ec10d3ea56a27d40d2885b5a39433bc22d7f08
+            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.3-202612140136-18-trixie@sha256:e287c6b96448c1014eadd9dc67727c6943022fcfb8362aea5b268072b865550b
           ld_library_path:
             - system
         - name: pg-durable
@@ -438,7 +438,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202612012131-19-trixie@sha256:5da8725256346d7b3b4800ba86f98c893297c770b9e10d70f49b21881fd05df9
         - name: pg-duckdb
           image:
-            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.2-202611241557-19-trixie@sha256:f1985a91f92d97a2493d679ce86de605de48a921c2397cd2ddb9fc79bbf74db9
+            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.3-202612140136-19-trixie@sha256:e7c128388ecf69c181723205e4ea60f7089df0accb50f92b1e5c2fd1b3e7a88a
           ld_library_path:
             - system
         - name: pg-gvm

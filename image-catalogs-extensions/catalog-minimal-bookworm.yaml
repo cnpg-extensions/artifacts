@@ -104,7 +104,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202612012131-18-bookworm@sha256:078c1b73e26d2b1932010a022dedf80a09bf9945a54a0d0212865875bde0633d
         - name: pg-duckdb
           image:
-            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.2-202611241557-18-bookworm@sha256:237ecba2d63e5850e53cef91a91f11049c81770dd2891dddc6458b4fdd7abcaa
+            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.3-202612140136-18-bookworm@sha256:b9d08f2205550191314ac998b544ea387111af1f2f09a6b4cf1c1d2aa2a39641
           ld_library_path:
             - system
         - name: pg-durable
@@ -423,7 +423,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-dirtyread:2.8-202612012131-19-bookworm@sha256:80c48effaa9b9f18fa1502ad3af23315a18a3570af0f3422a863791636d72e1f
         - name: pg-duckdb
           image:
-            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.2-202611241557-19-bookworm@sha256:ccaa3c771bdfbfd0ba6ece102ec2ff6ff50066417f95adf80198048b86625df1
+            reference: ghcr.io/cnpg-extensions/pg-duckdb:1.2.3-202612140136-19-bookworm@sha256:9f3e6350e431e547cdd43a5e456d0d9bc429e27e9441e00c147b300dca4aacab
           ld_library_path:
             - system
         - name: pg-hint-plan
