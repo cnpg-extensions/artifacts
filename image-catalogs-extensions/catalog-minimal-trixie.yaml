@@ -191,7 +191,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-stat-tcpinfo:1.1-202612020157-18-trixie@sha256:9856f7fa9580424c3d1ac7af27fe000ea052cbfa269606177fbb040dc253bdc0
         - name: pg-statviz
           image:
-            reference: ghcr.io/cnpg-extensions/pg-statviz:1.3-202612181505-18-trixie@sha256:c05fda07c7a1cf1d8f571a61a999f1ae49c980da19b3a47cc24d7bb427a55d24
+            reference: ghcr.io/cnpg-extensions/pg-statviz:1.3-202612181527-18-trixie@sha256:edeaf5fac65802fd915921fce13ffdfb76fd4ba255fd569a23ad4ff3ebe92a4c
         - name: pg-textsearch
           image:
             reference: ghcr.io/cnpg-extensions/pg-textsearch:1.6.1-202612092219-18-trixie@sha256:00b5bb5a6892895bf1d7faba87de7f6c8f1f5cd553421f8cab1798abf585f164
