@@ -165,7 +165,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.2-202612172033-18-trixie@sha256:3c6920b4e179141fcdb72976f403962396778711583fd08f1eb60f9642cb15aa
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.3-202612200740-18-trixie@sha256:f6c2f648f8d07613b906b415a248e36816cd2688a26aea52fcf73620671654fd
           ld_library_path:
             - system
         - name: pg-session-jwt
@@ -485,7 +485,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.2-202612172033-19-trixie@sha256:9faee1034b7d3303f40445f8ee6422f5efd4b42ecc58a6c376bdfd5dec8f17a7
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.3-202612200740-19-trixie@sha256:b1cdd25fbd61ebf7a762a3265d3786e3209f34599b3ccef22d6e44d5b217a388
           ld_library_path:
             - system
         - name: pg-similarity
