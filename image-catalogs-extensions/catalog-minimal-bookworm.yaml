@@ -36,7 +36,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-18-bookworm@sha256:dabb08410dc0530b7e11616a42bd4fe37075b5782e14d7bb112e457eda646d00
         - name: decoderbufs
           image:
-            reference: ghcr.io/cnpg-extensions/decoderbufs:3.7.0-202611122323-18-bookworm@sha256:ae9447d10016969af67996c1242b7499d9dbb9a0a3ce804f4681496d8e88db95
+            reference: ghcr.io/cnpg-extensions/decoderbufs:3.8.0-202612212210-18-bookworm@sha256:3d1797a651dfc84b2c3e62de35d26d8f998b905289fc68500a84c368e8638d32
           ld_library_path:
             - system
         - name: extra-window-functions

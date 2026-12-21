@@ -36,7 +36,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/debversion:1.2.0-202612012126-18-trixie@sha256:5b358b39f1527cfb32be942c766d2d63d8de87c9fdd1198bdc7c5a3179a0249e
         - name: decoderbufs
           image:
-            reference: ghcr.io/cnpg-extensions/decoderbufs:3.7.0-202611122323-18-trixie@sha256:6826a4eb3e15e3481d0f59b267e432adee9d48e6c39e3a45b88cc7152116eb9c
+            reference: ghcr.io/cnpg-extensions/decoderbufs:3.8.0-202612212210-18-trixie@sha256:4fefe803476ea018c538c47dfb4b82def5ddb3b5a79a83410e555e6aac9eda7a
           ld_library_path:
             - system
         - name: documentdb
