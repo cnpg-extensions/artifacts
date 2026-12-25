@@ -115,7 +115,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pg-graphql:1.6.3-202611160102-18-bookworm@sha256:c57daaa84ffceff7641e812cfabf9ac87ad1ed33ea9f5472855397ce1cddb6ef
         - name: pg-hint-plan
           image:
-            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.8.1-202612020156-18-bookworm@sha256:9545c6fb91ff6b79bf1f3d846702d2ffda3b64380e724aab8de5bb4c5a60966a
+            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.8.1-202612251221-18-bookworm@sha256:f190e279b97c3eefe4066b6c234b06986ebe73d812b9c5e31b085c0c07a8c478
         - name: pg-ivm
           image:
             reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612211314-18-bookworm@sha256:f96783cb7a1057a7d32facc55b364bf5e859a5ab1595a7d16aa3ab63ad0ed1f4
@@ -428,7 +428,7 @@ spec:
             - system
         - name: pg-hint-plan
           image:
-            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.9.0-202612020156-19-bookworm@sha256:f5aa98608ba4d6526cb539b354d2cda576b13a1b402ca76b5bf3324c567c4cd8
+            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.9.0-202612251221-19-bookworm@sha256:ceb18f22fedb20d1c2e3fb88b2b261ec4a222f035b453453545d852ec0d9a86c
         - name: pg-ivm
           image:
             reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612211314-19-bookworm@sha256:eecf6dbea0431e568fa694da3fea43cf444a514ad441411b9e35287456e4725f

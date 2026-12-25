@@ -125,7 +125,7 @@ spec:
             - system
         - name: pg-hint-plan
           image:
-            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.8.1-202612020156-18-trixie@sha256:3e696dc35fb156a5f3f96a450014fa6dcad8bcf1c7c595c4b6d0146cb895bd2e
+            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.8.1-202612251221-18-trixie@sha256:f770796d240afd68539ef27a11f054255924b7e43f4833e87e819d39a5e22ca2
         - name: pg-ivm
           image:
             reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612211314-18-trixie@sha256:a809b9f77e080f9d6cfa38a51d0bba968e5a375ba5c9f8e734445a757cce77bd
@@ -448,7 +448,7 @@ spec:
             - system
         - name: pg-hint-plan
           image:
-            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.9.0-202612020156-19-trixie@sha256:6b4f247bfc6cdf7ac6eb4cc1d4ff7649324cea6a624dad84dd9492a56a3ede44
+            reference: ghcr.io/cnpg-extensions/pg-hint-plan:1.9.0-202612251221-19-trixie@sha256:45837195ac410b0167209ffeb3aebfc686ba6a6277479050ad13b91851855055
         - name: pg-ivm
           image:
             reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612211314-19-trixie@sha256:a06dc968e400f1d45d606f6995ab82aa93fc7ffc74d2bcbbf26cb55c87016597
