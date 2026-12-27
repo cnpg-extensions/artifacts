@@ -75,7 +75,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/mimeo:1.5.1-202612020032-18-bookworm@sha256:e654ecac1c258b771502afe34a69b59faa3bad9fb9c23c313f0e3c32b87e18cb
         - name: mobilitydb
           image:
-            reference: ghcr.io/cnpg-extensions/mobilitydb:1.3.3-202612200924-18-bookworm@sha256:9038d2b53fb3172ddb32daf0c838be8d49e50f629708ede7a6b858fccc6cd03c
+            reference: ghcr.io/cnpg-extensions/mobilitydb:1.3.3-202612271012-18-bookworm@sha256:732e57413540693aec37cf4be2457353d74c10979a322470a13cdbffcaf26bbe
           ld_library_path:
             - system
         - name: numeral
