@@ -165,7 +165,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.4-202612240221-18-trixie@sha256:1e42f46b9666459433bdf368b689f148c806e82ac0bdb45553be8f723a0c54e3
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.5-202612300203-18-trixie@sha256:cf72e4172ec723d790ddbd45d5ef7b63223d9965e2a45e0108dd231d71d9cd42
           ld_library_path:
             - system
         - name: pg-session-jwt
@@ -297,7 +297,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-18-trixie@sha256:63bd94a9ac2b99de2fd476750fb603e8a7ddeb3430899f4c55b013f1abc6d400
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291718-18-trixie@sha256:f6a4554708b08d7df17930e2fe85fee493226d14d0d87e8ec3ad6503b459c712
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-18-trixie@sha256:4b491839a14715edc27c791cd6bcf67d575cb1a4570b9affccaa88e47198e082
           ld_library_path:
             - system
           env:
@@ -485,7 +485,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.4-202612240221-19-trixie@sha256:2094621d2f9e222ee30f89658c81302327a1fdcb4354270bba680026b21f97d7
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.5-202612300203-19-trixie@sha256:89ac167f9bd51f1644f0ce90ae5f1543efeaed25df649f7ecac24e659f59286f
           ld_library_path:
             - system
         - name: pg-similarity
@@ -611,7 +611,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-19-trixie@sha256:f8e87835e9ddf059cd1df5b92621ea036057cdcc5bca9b15887122d05d2cc3e0
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612291718-19-trixie@sha256:16940d1bcd9e290d35b3073bb624a209b721cf4232c2c9a51287d8f81942cd58
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-19-trixie@sha256:dad6b809a43bcd88073ebb6c5f6c84e6afe2195f7c43d1c3f93fea7dfd1575a3
           ld_library_path:
             - system
           env:

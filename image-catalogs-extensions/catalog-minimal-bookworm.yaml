@@ -155,7 +155,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.4-202612240221-18-bookworm@sha256:8f782250b9862276ff7e395d2a9d389d429bcd191dd1413dbb015df795d18132
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.5-202612300203-18-bookworm@sha256:c9f6e5ec92873f855f63f8d0cda94258807960ebfdfbb0cecfd5297b88f865bb
           ld_library_path:
             - system
         - name: pg-session-jwt
@@ -287,7 +287,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-18-bookworm@sha256:20ae195edbfc898aaa1433232f68023420b55ac69a36037ea669efd091c1be25
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291718-18-bookworm@sha256:0f03b89ee7881f0fbd6db518e1676bb08acedeb2eeac6ee551bc01158956dbcc
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-18-bookworm@sha256:3643f603bffe1c1da967bd1960805aac8a3266361a8906f73d82ea354a570eee
           ld_library_path:
             - system
           env:
@@ -465,7 +465,7 @@ spec:
             - system
         - name: pg-search
           image:
-            reference: ghcr.io/cnpg-extensions/pg-search:0.28.4-202612240221-19-bookworm@sha256:d6899d228d79344b45e16d63001e3c12880f1fbcadebb7a11637fcff721ac58f
+            reference: ghcr.io/cnpg-extensions/pg-search:0.28.5-202612300203-19-bookworm@sha256:04c1e7d7adb03510777d87a9f21212b4d37217f3cc52f5e15d143c4c2d7962e2
           ld_library_path:
             - system
         - name: pg-similarity
@@ -591,7 +591,7 @@ spec:
             reference: ghcr.io/cnpg-extensions/pointcloud:1.2.5-202612022217-19-bookworm@sha256:5ecbdc40e16311dc95a8764ea1414e9ee5c0989abbd194d7f834996d8a650087
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612291718-19-bookworm@sha256:3c03228a64e4f4d6a2aba6ae958c02115661779999b855cca50e1ecca3c48024
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-19-bookworm@sha256:18120ac558fb99a5cd920f7c1e2901ce5399be0b451e9127b346398919d5fae6
           ld_library_path:
             - system
           env:
